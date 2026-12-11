@@ -1,0 +1,16 @@
+DLinear SynVAR-drift-g305 1 {'epoch': 1, 'train': 0.892872464836092, 'val': 0.8401288708509661}
+DLinear SynVAR-drift-g305 1 {'epoch': 2, 'train': 0.7949837773366082, 'val': 0.8151791308000983}
+DLinear SynVAR-drift-g305 1 {'epoch': 3, 'train': 0.7778301037343821, 'val': 0.8065673264579059}
+DLinear SynVAR-drift-g305 1 {'epoch': 4, 'train': 0.7714881381594149, 'val': 0.8022949677935581}
+DLinear SynVAR-drift-g305 1 {'epoch': 5, 'train': 0.7682400744660456, 'val': 0.8004849208464243}
+DLinear SynVAR-drift-g305 1 {'epoch': 6, 'train': 0.7659035199566891, 'val': 0.7993324944430196}
+DLinear SynVAR-drift-g305 1 {'epoch': 7, 'train': 0.7649516808359247, 'val': 0.7984540056344576}
+DLinear SynVAR-drift-g305 1 {'epoch': 8, 'train': 0.7644170831916923, 'val': 0.798080512431072}
+DLinear SynVAR-drift-g305 1 {'epoch': 9, 'train': 0.7641072622815469, 'val': 0.7987489781033599}
+DLinear SynVAR-drift-g305 1 {'epoch': 10, 'train': 0.7631470180095586, 'val': 0.7968321329387343}
+DLinear SynVAR-drift-g305 1 {'epoch': 11, 'train': 0.7639697252359605, 'val': 0.7980202004921133}
+DLinear SynVAR-drift-g305 1 {'epoch': 12, 'train': 0.763284801092363, 'val': 0.7980340219781248}
+DLinear SynVAR-drift-g305 1 {'epoch': 13, 'train': 0.7633468414607801, 'val': 0.7972862299093785}
+DLinear SynVAR-drift-g305 1 {'epoch': 14, 'train': 0.7628096525830433, 'val': 0.7976958067506625}
+DLinear SynVAR-drift-g305 1 {'epoch': 15, 'train': 0.7627930677026734, 'val': 0.7974053009051466}
+{"dataset": "SynVAR-drift-g305", "backbone": "DLinear", "seed": 1, "epochs": 15, "best_val_mse": 0.7968321329387343, "test_mse_batch": 0.9981564617262974, "test_mae_batch": 0.78851277137033, "n_params": 130368, "seconds": 18.6, "n_valid_labels": {"train": [811104, 811104, 811104, 811104, 811104, 811104, 811104], "val": [267360, 267360, 267360, 267360, 267360, 267360, 267360], "test": [267360, 267360, 267360, 267360, 267360, 267360, 267360]}, "n_label_elems": {"train": 811104, "val": 267360, "test": 267360}, "stream_info": {"seed": 305, "C": 7, "drift": true, "max_companion_radius_on_path": 0.8499999999999988, "sha256_z": "e15c9d9dcb0f5ab0d3f27f4e24cfeb3d46df9ab03ef80fda63b5232aee6b15c9"}, "device": "cuda:1"}

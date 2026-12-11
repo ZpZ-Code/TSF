@@ -1,0 +1,27 @@
+DLinear SynVAR-drift-g301 0 {'epoch': 1, 'train': 0.9523742552986718, 'val': 0.7800342853001838}
+DLinear SynVAR-drift-g301 0 {'epoch': 2, 'train': 0.8591529041304624, 'val': 0.7556483291322027}
+DLinear SynVAR-drift-g301 0 {'epoch': 3, 'train': 0.8430323264652625, 'val': 0.747210564474331}
+DLinear SynVAR-drift-g301 0 {'epoch': 4, 'train': 0.8366287261023557, 'val': 0.7426544499925194}
+DLinear SynVAR-drift-g301 0 {'epoch': 5, 'train': 0.8330512790751636, 'val': 0.7408742751546871}
+DLinear SynVAR-drift-g301 0 {'epoch': 6, 'train': 0.8311456110244407, 'val': 0.739500842730775}
+DLinear SynVAR-drift-g301 0 {'epoch': 7, 'train': 0.8292068753923688, 'val': 0.7391878117452659}
+DLinear SynVAR-drift-g301 0 {'epoch': 8, 'train': 0.829512774047995, 'val': 0.7385562478960952}
+DLinear SynVAR-drift-g301 0 {'epoch': 9, 'train': 0.8281710994871039, 'val': 0.738705149257021}
+DLinear SynVAR-drift-g301 0 {'epoch': 10, 'train': 0.8284033698246891, 'val': 0.7386326271560015}
+DLinear SynVAR-drift-g301 0 {'epoch': 11, 'train': 0.8282997012138367, 'val': 0.7380997715092545}
+DLinear SynVAR-drift-g301 0 {'epoch': 12, 'train': 0.8295561478550273, 'val': 0.7378439967913781}
+DLinear SynVAR-drift-g301 0 {'epoch': 13, 'train': 0.8291304147333131, 'val': 0.7385122370452893}
+DLinear SynVAR-drift-g301 0 {'epoch': 14, 'train': 0.8280891565451944, 'val': 0.7383096109712961}
+DLinear SynVAR-drift-g301 0 {'epoch': 15, 'train': 0.8291639999339455, 'val': 0.7380325425656685}
+DLinear SynVAR-drift-g301 0 {'epoch': 16, 'train': 0.8282879456541592, 'val': 0.7373145307691075}
+DLinear SynVAR-drift-g301 0 {'epoch': 17, 'train': 0.8289649423800016, 'val': 0.7371647110370181}
+DLinear SynVAR-drift-g301 0 {'epoch': 18, 'train': 0.8282119004349959, 'val': 0.7382272414267548}
+DLinear SynVAR-drift-g301 0 {'epoch': 19, 'train': 0.8289674605642047, 'val': 0.7377696629945178}
+DLinear SynVAR-drift-g301 0 {'epoch': 20, 'train': 0.8271305578991883, 'val': 0.7374668676730679}
+DLinear SynVAR-drift-g301 0 {'epoch': 21, 'train': 0.8294511446379181, 'val': 0.7370224094252266}
+DLinear SynVAR-drift-g301 0 {'epoch': 22, 'train': 0.8295620419925317, 'val': 0.7378110982316513}
+DLinear SynVAR-drift-g301 0 {'epoch': 23, 'train': 0.829525521823338, 'val': 0.7375183841209284}
+DLinear SynVAR-drift-g301 0 {'epoch': 24, 'train': 0.8278254064402186, 'val': 0.7384815676228413}
+DLinear SynVAR-drift-g301 0 {'epoch': 25, 'train': 0.8278983445992147, 'val': 0.7382248870570446}
+DLinear SynVAR-drift-g301 0 {'epoch': 26, 'train': 0.8300079913963949, 'val': 0.7388849496331859}
+{"dataset": "SynVAR-drift-g301", "backbone": "DLinear", "seed": 0, "epochs": 26, "best_val_mse": 0.7370224094252266, "test_mse_batch": 0.8155097110236599, "test_mae_batch": 0.7148100249062259, "n_params": 130368, "seconds": 32.2, "n_valid_labels": {"train": [811104, 811104, 811104, 811104, 811104, 811104, 811104], "val": [267360, 267360, 267360, 267360, 267360, 267360, 267360], "test": [267360, 267360, 267360, 267360, 267360, 267360, 267360]}, "n_label_elems": {"train": 811104, "val": 267360, "test": 267360}, "stream_info": {"seed": 301, "C": 7, "drift": true, "max_companion_radius_on_path": 0.8499999999999985, "sha256_z": "2468407673af8648bb57340947d8776b055c140af2a1b89bf233ef98f9534fc3"}, "device": "cuda:0"}

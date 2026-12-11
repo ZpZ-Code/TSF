@@ -1,0 +1,47 @@
+### 2026-12-11 04:53:43 tag=R0_P_lr0.001_s0 repo=/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026 GPU=1
+### opts: DATA.BASE_DIR /data/datasets/zpz/warehouse/TSF/workspace/data_tafas/ DATA.NAME ETTh1 DATA.PRED_LEN 96 MODEL.NAME DLinear MODEL.pred_len 96 TRAIN.ENABLE False TRAIN.CHECKPOINT_DIR ./checkpoints/DLinear_tafasckpt/ETTh1_96/ TEST.ENABLE False TTA.ENABLE True TTA.SOLVER.WEIGHT_DECAY 0.0001 TTA.COSA.BATCH_SIZE 48 TTA.COSA.STEPS 3 TTA.COSA.BUFFER_CONTEXT_SIZE 10 TTA.COSA.FAST_ADAPTATION True TTA.COSA.PER_BATCH_LR_RESET True TTA.COSA.ADAPTIVE_LR True TTA.COSA.PERIOD_N 1 TTA.SOLVER.BASE_LR 0.001 TTA.COSA.ADAPTER_TYPE Linear TTA.COSA.PAAS True TTA.COSA.POGT True TTA.COSA.PARTIAL_ADAPT True TTA.COSA.ADJUST_PRED True SEED 0 RESULT_DIR ./results/COSA_r3_R0_P_s0/
+{
+  "model": "SimpleAdapter",
+  "time_statistics": {
+    "adapter_operations": {
+      "context_generation_ms": 1.513,
+      "adapter_forward_pass_ms": 1.077,
+      "final_prediction_ms": 1.141,
+      "total_adapter_operation_ms": 3.731
+    },
+    "adaptation_training": {
+      "loss_computation_ms": 1.029,
+      "backward_update_ms": 8.68,
+      "per_adaptation_step_ms": 12.155,
+      "total_per_batch_ms": 36.47,
+      "adaptation_steps": 3,
+      "pogt": true,
+      "full_gt_adaptation_ms": 35.801,
+      "full_gt_adaptation_count": 129,
+      "partial_gt_adaptation_ms": 37.113,
+      "partial_gt_adaptation_count": 134,
+      "pending_at_teardown": 5
+    },
+    "other_operations": {
+      "base_model_prediction_ms": 2.382,
+      "buffer_update_ms": 1.253,
+      "metric_computation_ms": 3.309,
+      "paas_period_calculation_ms": 4.915
+    },
+    "overall_stats": {
+      "total_time_seconds": 12.44,
+      "total_adaptations": 789,
+      "avg_time_per_adaptation_ms": 36.47,
+      "throughput_samples_per_sec": 272.4
+    }
+  },
+  "final_results": {
+    "adaptation_count": 789,
+    "test_mse": 0.4652795195579529
+  },
+  "parameters": {
+    "total_params": 71911
+  }
+}
+{"r3_extra": {"repo": "/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026", "seed": 0, "base_lr": 0.001, "max_lr": 0.005, "min_lr": 0.0001, "paas": true, "pogt": true, "partial_adapt": true, "adjust_pred": true, "test_mse": 0.4652795195579529, "test_mae": 0.46362707018852234, "n_windows": 3389, "n_batches": 134, "avg_batch_size": 25.291044776119403, "n_adapt_steps": 789}}
+### exit=0 2026-12-11 04:54:02

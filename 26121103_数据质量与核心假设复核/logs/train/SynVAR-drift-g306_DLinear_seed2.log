@@ -1,0 +1,18 @@
+DLinear SynVAR-drift-g306 2 {'epoch': 1, 'train': 0.8845190755406717, 'val': 0.7218705584231}
+DLinear SynVAR-drift-g306 2 {'epoch': 2, 'train': 0.7941762276161882, 'val': 0.6997336723625716}
+DLinear SynVAR-drift-g306 2 {'epoch': 3, 'train': 0.7797551594282451, 'val': 0.6926389086477837}
+DLinear SynVAR-drift-g306 2 {'epoch': 4, 'train': 0.7714470862445975, 'val': 0.6885067142950649}
+DLinear SynVAR-drift-g306 2 {'epoch': 5, 'train': 0.767582082658782, 'val': 0.6863953831644867}
+DLinear SynVAR-drift-g306 2 {'epoch': 6, 'train': 0.7656635530012891, 'val': 0.6853543802297063}
+DLinear SynVAR-drift-g306 2 {'epoch': 7, 'train': 0.765096028048293, 'val': 0.6842090503307472}
+DLinear SynVAR-drift-g306 2 {'epoch': 8, 'train': 0.7636713766513911, 'val': 0.6834353643696033}
+DLinear SynVAR-drift-g306 2 {'epoch': 9, 'train': 0.762690005893994, 'val': 0.6827032806221681}
+DLinear SynVAR-drift-g306 2 {'epoch': 10, 'train': 0.7630042084177634, 'val': 0.6828566277344084}
+DLinear SynVAR-drift-g306 2 {'epoch': 11, 'train': 0.7638554671653232, 'val': 0.6823113114607378}
+DLinear SynVAR-drift-g306 2 {'epoch': 12, 'train': 0.762744967202495, 'val': 0.6819436540886552}
+DLinear SynVAR-drift-g306 2 {'epoch': 13, 'train': 0.7621255252594338, 'val': 0.682511044665566}
+DLinear SynVAR-drift-g306 2 {'epoch': 14, 'train': 0.7626444383671409, 'val': 0.6829824988512012}
+DLinear SynVAR-drift-g306 2 {'epoch': 15, 'train': 0.7637212684279994, 'val': 0.6825251458373408}
+DLinear SynVAR-drift-g306 2 {'epoch': 16, 'train': 0.7641445317662748, 'val': 0.6826702276091092}
+DLinear SynVAR-drift-g306 2 {'epoch': 17, 'train': 0.7626441699221618, 'val': 0.6820110750553027}
+{"dataset": "SynVAR-drift-g306", "backbone": "DLinear", "seed": 2, "epochs": 17, "best_val_mse": 0.6819436540886552, "test_mse_batch": 0.7456457977673229, "test_mae_batch": 0.6729094741506904, "n_params": 130368, "seconds": 21.6, "n_valid_labels": {"train": [811104, 811104, 811104, 811104, 811104, 811104, 811104], "val": [267360, 267360, 267360, 267360, 267360, 267360, 267360], "test": [267360, 267360, 267360, 267360, 267360, 267360, 267360]}, "n_label_elems": {"train": 811104, "val": 267360, "test": 267360}, "stream_info": {"seed": 306, "C": 7, "drift": true, "max_companion_radius_on_path": 0.8499999999999986, "sha256_z": "b89c21172210df0d0ada89d135d723ec474e7e971330d29653858ec428df170a"}, "device": "cuda:2"}

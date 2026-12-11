@@ -1,0 +1,6 @@
+method,params,opt,mem
+Frozen,"none (frozen backbone, hash-checked)",none,none
+Naive,"adapter.W (H x H), adapter.b (H)",Adam exp_avg / exp_avg_sq / step,none (the window of origin t-H is read from the stream at t and not kept)
+Huber,"adapter.W (H x H), adapter.b (H)",Adam exp_avg / exp_avg_sq / step,none
+TAFAS-Full,"in_cali (GCM L x L x C + gate + bias), out_cali (GCM H x H x C + gate + bias)",Adam exp_avg / exp_avg_sq / step,"PAAS block queue: pending blocks (t0, B) whose windows are re-read from the stream when the block matures (no data copy kept); open block"
+COSA-Full,adapter: C x Linear(H+K -> H) + gate (C),Adam exp_avg / exp_avg_sq / step; adaptive-lr state current_lr and loss_history (5 losses),"history deque (<=200 target means of matured blocks; last K=10 form the context), hist_ids, ctx_at_origin / ctx_id_at_origin (context stored at prediction time for pending origins, re-used by the block update), PAAS block queue, open block"

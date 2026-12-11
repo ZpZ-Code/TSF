@@ -1,0 +1,46 @@
+### 2026-12-11 05:10:35 tag=R2_F_lr0.005_s8 repo=/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026 GPU=1
+### opts: DATA.BASE_DIR /data/datasets/zpz/warehouse/TSF/workspace/data_tafas/ DATA.NAME ETTh1 DATA.PRED_LEN 96 MODEL.NAME DLinear MODEL.pred_len 96 TRAIN.ENABLE False TRAIN.CHECKPOINT_DIR ./checkpoints/DLinear_tafasckpt/ETTh1_96/ TEST.ENABLE False TTA.ENABLE True TTA.SOLVER.WEIGHT_DECAY 0.0001 TTA.COSA.BATCH_SIZE 48 TTA.COSA.STEPS 3 TTA.COSA.BUFFER_CONTEXT_SIZE 10 TTA.COSA.FAST_ADAPTATION True TTA.COSA.PER_BATCH_LR_RESET True TTA.COSA.ADAPTIVE_LR True TTA.COSA.PERIOD_N 1 TTA.SOLVER.BASE_LR 0.005 TTA.COSA.ADAPTER_TYPE Linear TTA.COSA.PAAS False TTA.COSA.POGT True TTA.COSA.PARTIAL_ADAPT False TTA.COSA.ADJUST_PRED False SEED 8 RESULT_DIR ./results/COSA_r3_R2_F_lr0.005_s8/
+{
+  "model": "SimpleAdapter",
+  "time_statistics": {
+    "adapter_operations": {
+      "context_generation_ms": 1.144,
+      "adapter_forward_pass_ms": 1.011,
+      "final_prediction_ms": 1.28,
+      "total_adapter_operation_ms": 3.435
+    },
+    "adaptation_training": {
+      "loss_computation_ms": 1.166,
+      "backward_update_ms": 8.361,
+      "per_adaptation_step_ms": 11.727,
+      "total_per_batch_ms": 35.186,
+      "adaptation_steps": 3,
+      "pogt": true,
+      "full_gt_adaptation_ms": 35.186,
+      "full_gt_adaptation_count": 68,
+      "partial_gt_adaptation_ms": 0,
+      "partial_gt_adaptation_count": 0,
+      "pending_at_teardown": 3
+    },
+    "other_operations": {
+      "base_model_prediction_ms": 4.738,
+      "buffer_update_ms": 1.008,
+      "metric_computation_ms": 3.308
+    },
+    "overall_stats": {
+      "total_time_seconds": 3.61,
+      "total_adaptations": 204,
+      "avg_time_per_adaptation_ms": 35.186,
+      "throughput_samples_per_sec": 938.1
+    }
+  },
+  "final_results": {
+    "adaptation_count": 204,
+    "test_mse": 0.461383581161499
+  },
+  "parameters": {
+    "total_params": 71911
+  }
+}
+{"r3_extra": {"repo": "/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026", "seed": 8, "base_lr": 0.005, "max_lr": 0.005, "min_lr": 0.0001, "paas": false, "pogt": true, "partial_adapt": false, "adjust_pred": false, "test_mse": 0.461383581161499, "test_mae": 0.46233049035072327, "n_windows": 3389, "n_batches": 71, "avg_batch_size": 47.732394366197184, "n_adapt_steps": 204}}
+### exit=0 2026-12-11 05:10:47

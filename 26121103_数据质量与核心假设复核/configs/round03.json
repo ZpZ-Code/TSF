@@ -1,0 +1,31 @@
+{
+  "L": 96,
+  "H": 96,
+  "backbone": "DLinear",
+  "model_seeds": [0, 1, 2],
+  "datasets": {
+    "ETTh1":        {"kind": "real", "note": "control: Round-02 processing and split unchanged; Round-02 DLinear checkpoints re-used (sha256 recorded)",
+                     "drain_margin_mult_H": 4, "event_base_seed": 33000, "nested_r2_events": true},
+    "WeatherClean": {"kind": "real", "note": "-9999 = missing; train stats from valid obs; causal ffill input; masked labels/eval; DLinear retrained",
+                     "drain_margin_mult_H": 12, "event_base_seed": 34000},
+    "SynVAR":       {"kind": "synthetic", "generator": "tsf.data.make_synthetic(drift=True), Round-01 generator, parameters fixed",
+                     "data_seeds": [301, 302, 303, 304, 305, 306, 307, 308, 309, 310],
+                     "drain_margin_mult_H": 4, "events_per_series": 3, "event_base_seed_offset": 35000}
+  },
+  "drain_margin_note": "M is the extra room after the nominal drain e+L+H for delayed actual drains (Round-02 audit: COSA up to 3.7H on ETTh1, 10H on Weather); fixed before Round-03 runs. A block = pre W=96 | H+D | L+H | M | post 4H; blocks share no data row.",
+  "backbone_train": {"DLinear": {"note": "Round-01/02 recipe; Round 03: loss / early-stopping MSE only on valid labels",
+                                 "optimizer": "adam", "lr": 0.001, "batch_size": 64, "max_epochs": 30, "patience": 5, "loss": "masked mse"}},
+  "methods": ["Frozen", "Naive", "Huber", "TAFAS-Full", "COSA-Full"],
+  "hp_grid": {
+    "Naive": {"lr": [1e-5, 3e-5, 1e-4, 3e-4, 1e-3]},
+    "Huber": {"lr": [1e-5, 3e-5, 1e-4, 3e-4, 1e-3], "delta": [0.1, 0.25, 0.5, 1.0]},
+    "TAFAS-Full": {"lr": [1e-4, 3e-4, 1e-3, 3e-3, 1e-2]},
+    "COSA-Full": {"lr": [1e-4, 3e-4, 1e-3, 3e-3, 1e-2]}
+  },
+  "hp_boundary_extension": "if the best lr lies on a grid edge, the lr grid is extended ONCE on the validation split by two further points in that direction (x3 steps; other hyper-parameters at their best value), then locked",
+  "hp_selection": "online Clean run on the validation split of the same dataset / series, model seed 0, min mean (valid) MSE; locked before any test run; never uses Round-02 test results",
+  "fault": {"operator": "bias", "magnitude": 0.5, "duration_mult_H": 4, "tag": "r3_bias0.5_D4H"},
+  "scenarios": ["Clean", "Input-only", "Feedback-only", "Both"],
+  "probe": {"times": ["nominal", "actual"], "horizon_mult_H": 4,
+            "components": ["mem<-Clean", "opt<-Clean", "opt<-reset", "params<-Clean"]}
+}

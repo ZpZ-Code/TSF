@@ -1,0 +1,3 @@
+dataset,pairs,pairs_eval_window_overlap,pairs_data_rows_overlap,pairs_fault_rows_overlap,pairs_actual_drain_overlap,mean_eval_window_frac
+ETTh1,15,15,15,6,8,0.5292
+Weather,15,1,1,0,1,0.037333333333333336

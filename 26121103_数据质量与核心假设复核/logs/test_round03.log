@@ -1,0 +1,8 @@
+t01_weather_cleaning_and_causal_ffill	PASS	
+t02_masked_loss	PASS	
+t03_masked_errors	PASS	
+t04_online_feedback_mask_hides_invalid_labels	PASS	
+t05_fault_on_observed_stream_with_missing	PASS	
+t06_event_blocks_are_disjoint_and_maximal	PASS	
+t07_single_component_probes_are_independent	PASS	
+7/7 passed

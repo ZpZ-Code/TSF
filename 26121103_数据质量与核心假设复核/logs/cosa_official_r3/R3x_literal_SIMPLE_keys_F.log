@@ -1,0 +1,17 @@
+### 2026-12-11 04:54:02 tag=R3x_literal_SIMPLE_keys_F repo=/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026_first_43a8c8d GPU=1
+### opts: DATA.BASE_DIR /data/datasets/zpz/warehouse/TSF/workspace/data_tafas/ DATA.NAME ETTh1 DATA.PRED_LEN 96 MODEL.NAME DLinear MODEL.pred_len 96 TRAIN.ENABLE False TRAIN.CHECKPOINT_DIR ./checkpoints/DLinear_tafasckpt/ETTh1_96/ TEST.ENABLE False TTA.ENABLE True TTA.SOLVER.BASE_LR 0.001 TTA.SOLVER.WEIGHT_DECAY 0.0001 TTA.SIMPLE.BATCH_SIZE 48 TTA.SIMPLE.STEPS 3 TTA.SIMPLE.BUFFER_CONTEXT_SIZE 10 TTA.SIMPLE.FAST_ADAPTATION True TTA.SIMPLE.PER_BATCH_LR_RESET True TTA.SIMPLE.ADAPTIVE_LR True TTA.SIMPLE.PAAS False TTA.SIMPLE.PERIOD_N 1 RESULT_DIR ./results/SIMPLE_r3_R3x/
+Traceback (most recent call last):
+  File "/data/datasets/zpz/warehouse/TSF/审阅/26121103_数据质量与核心假设复核/configs/cosa_r3_wrapper.py", line 50, in <module>
+    main.main()
+  File "/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026_first_43a8c8d/main.py", line 35, in main
+    cfg = load_config(args)
+          ^^^^^^^^^^^^^^^^^
+  File "/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026_first_43a8c8d/utils/parser.py", line 48, in load_config
+    cfg.merge_from_list(args.opts)
+  File "/data/datasets/zpz/warehouse/TSF/workspace/venv/lib/python3.11/site-packages/yacs/config.py", line 238, in merge_from_list
+    _assert_with_logging(
+  File "/data/datasets/zpz/warehouse/TSF/workspace/venv/lib/python3.11/site-packages/yacs/config.py", line 545, in _assert_with_logging
+    assert cond, msg
+           ^^^^
+AssertionError: Non-existent key: TTA.SIMPLE.BATCH_SIZE
+### exit=1 2026-12-11 04:54:07

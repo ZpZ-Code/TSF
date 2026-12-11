@@ -1,0 +1,41 @@
+### 2026-12-11 04:55:06 tag=R3_P_lr0.001_s0 repo=/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026_first_43a8c8d GPU=1
+### opts: DATA.BASE_DIR /data/datasets/zpz/warehouse/TSF/workspace/data_tafas/ DATA.NAME ETTh1 DATA.PRED_LEN 96 MODEL.NAME DLinear MODEL.pred_len 96 TRAIN.ENABLE False TRAIN.CHECKPOINT_DIR ./checkpoints/DLinear_tafasckpt/ETTh1_96/ TEST.ENABLE False TTA.ENABLE True TTA.SOLVER.WEIGHT_DECAY 0.0001 TTA.COSA.BATCH_SIZE 48 TTA.COSA.STEPS 3 TTA.COSA.BUFFER_CONTEXT_SIZE 10 TTA.COSA.FAST_ADAPTATION True TTA.COSA.PER_BATCH_LR_RESET True TTA.COSA.ADAPTIVE_LR True TTA.COSA.PERIOD_N 1 TTA.SOLVER.BASE_LR 0.001 TTA.COSA.PAAS True SEED 0 RESULT_DIR ./results/SIMPLE_r3_R3_P_lr0.001_s0/
+{
+  "model": "SimpleAdapter",
+  "time_statistics": {
+    "adapter_operations": {
+      "context_generation_ms": 1.336,
+      "adapter_forward_pass_ms": 0.951,
+      "final_prediction_ms": 0.88,
+      "total_adapter_operation_ms": 3.167
+    },
+    "adaptation_training": {
+      "loss_computation_ms": 0.953,
+      "backward_update_ms": 7.957,
+      "per_adaptation_step_ms": 11.109,
+      "total_per_batch_ms": 33.332,
+      "adaptation_steps": 3
+    },
+    "other_operations": {
+      "base_model_prediction_ms": 2.336,
+      "buffer_update_ms": 4.164,
+      "metric_computation_ms": 3.729,
+      "paas_period_calculation_ms": 4.543
+    },
+    "overall_stats": {
+      "total_time_seconds": 7.42,
+      "total_adaptations": 402,
+      "avg_time_per_adaptation_ms": 33.332,
+      "throughput_samples_per_sec": 456.7
+    }
+  },
+  "final_results": {
+    "adaptation_count": 402,
+    "test_mse": 0.4631601870059967
+  },
+  "parameters": {
+    "total_params": 71911
+  }
+}
+{"r3_extra": {"repo": "/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026_first_43a8c8d", "seed": 0, "base_lr": 0.001, "max_lr": 0.005, "min_lr": 0.0001, "paas": true, "pogt": false, "partial_adapt": false, "adjust_pred": false, "test_mse": 0.4631601870059967, "test_mae": 0.4619412124156952, "n_windows": 3389, "n_batches": 134, "avg_batch_size": 25.291044776119403, "n_adapt_steps": 402}}
+### exit=0 2026-12-11 04:55:21

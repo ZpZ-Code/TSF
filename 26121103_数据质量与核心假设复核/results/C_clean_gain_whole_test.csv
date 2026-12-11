@@ -1,0 +1,16 @@
+family,method,value,seeds,n_units,mean,stability,sd,n_pos,ci_lo,ci_hi,p_signflip
+ETTh1,COSA-Full,clean_gain_whole_test_pct,"{""0"": 0.5, ""1"": 0.106, ""2"": 0.109}",1,0.23804155497054258,whole test of one stream,,,,,
+ETTh1,Frozen,clean_gain_whole_test_pct,"{""0"": 0.0, ""1"": 0.0, ""2"": 0.0}",1,0.0,whole test of one stream,,,,,
+ETTh1,Huber,clean_gain_whole_test_pct,"{""0"": 0.173, ""1"": 0.023, ""2"": 0.047}",1,0.08095651151861027,whole test of one stream,,,,,
+ETTh1,Naive,clean_gain_whole_test_pct,"{""0"": 0.374, ""1"": 0.308, ""2"": 0.314}",1,0.33228444617747294,whole test of one stream,,,,,
+ETTh1,TAFAS-Full,clean_gain_whole_test_pct,"{""0"": 1.158, ""1"": 1.0, ""2"": 0.926}",1,1.0277432438924798,whole test of one stream,,,,,
+SynVAR,COSA-Full,clean_gain_whole_test_pct,"{""0"": 0.908, ""1"": 0.913, ""2"": 0.867}",10,0.8958274559148798,ok,0.5491150038859828,9.0,0.5030142457129336,1.288640666116826,0.00390625
+SynVAR,Frozen,clean_gain_whole_test_pct,"{""0"": 0.0, ""1"": 0.0, ""2"": 0.0}",10,0.0,ok,0.0,0.0,0.0,0.0,1.0
+SynVAR,Huber,clean_gain_whole_test_pct,"{""0"": 0.052, ""1"": 0.023, ""2"": 0.026}",10,0.033572435015888746,ok,0.5549794410178506,3.0,-0.3634359407879698,0.4305808108197473,0.88671875
+SynVAR,Naive,clean_gain_whole_test_pct,"{""0"": -0.098, ""1"": -0.128, ""2"": -0.126}",10,-0.11732407341585568,ok,0.6316251110540202,2.0,-0.569161458592837,0.33451331176112564,0.58203125
+SynVAR,TAFAS-Full,clean_gain_whole_test_pct,"{""0"": 0.993, ""1"": 1.009, ""2"": 0.973}",10,0.9915140389115432,ok,0.4651940022379907,10.0,0.6587342967944638,1.3242937810286226,0.001953125
+WeatherClean,COSA-Full,clean_gain_whole_test_pct,"{""0"": 2.648, ""1"": 2.477, ""2"": 2.629}",1,2.5845718995218827,whole test of one stream,,,,,
+WeatherClean,Frozen,clean_gain_whole_test_pct,"{""0"": 0.0, ""1"": 0.0, ""2"": 0.0}",1,0.0,whole test of one stream,,,,,
+WeatherClean,Huber,clean_gain_whole_test_pct,"{""0"": 1.481, ""1"": 1.388, ""2"": 1.414}",1,1.4274411386499004,whole test of one stream,,,,,
+WeatherClean,Naive,clean_gain_whole_test_pct,"{""0"": 1.931, ""1"": 1.895, ""2"": 1.869}",1,1.8983576476963526,whole test of one stream,,,,,
+WeatherClean,TAFAS-Full,clean_gain_whole_test_pct,"{""0"": 4.02, ""1"": 4.271, ""2"": 4.678}",1,4.322802514379686,whole test of one stream,,,,,

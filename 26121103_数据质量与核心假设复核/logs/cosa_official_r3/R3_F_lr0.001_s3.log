@@ -1,0 +1,40 @@
+### 2026-12-11 04:59:30 tag=R3_F_lr0.001_s3 repo=/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026_first_43a8c8d GPU=1
+### opts: DATA.BASE_DIR /data/datasets/zpz/warehouse/TSF/workspace/data_tafas/ DATA.NAME ETTh1 DATA.PRED_LEN 96 MODEL.NAME DLinear MODEL.pred_len 96 TRAIN.ENABLE False TRAIN.CHECKPOINT_DIR ./checkpoints/DLinear_tafasckpt/ETTh1_96/ TEST.ENABLE False TTA.ENABLE True TTA.SOLVER.WEIGHT_DECAY 0.0001 TTA.COSA.BATCH_SIZE 48 TTA.COSA.STEPS 3 TTA.COSA.BUFFER_CONTEXT_SIZE 10 TTA.COSA.FAST_ADAPTATION True TTA.COSA.PER_BATCH_LR_RESET True TTA.COSA.ADAPTIVE_LR True TTA.COSA.PERIOD_N 1 TTA.SOLVER.BASE_LR 0.001 TTA.COSA.PAAS False SEED 3 RESULT_DIR ./results/SIMPLE_r3_R3_F_lr0.001_s3/
+{
+  "model": "SimpleAdapter",
+  "time_statistics": {
+    "adapter_operations": {
+      "context_generation_ms": 0.704,
+      "adapter_forward_pass_ms": 1.895,
+      "final_prediction_ms": 1.457,
+      "total_adapter_operation_ms": 4.056
+    },
+    "adaptation_training": {
+      "loss_computation_ms": 1.904,
+      "backward_update_ms": 12.583,
+      "per_adaptation_step_ms": 17.852,
+      "total_per_batch_ms": 53.564,
+      "adaptation_steps": 3
+    },
+    "other_operations": {
+      "base_model_prediction_ms": 7.405,
+      "buffer_update_ms": 2.939,
+      "metric_computation_ms": 2.795
+    },
+    "overall_stats": {
+      "total_time_seconds": 5.42,
+      "total_adaptations": 213,
+      "avg_time_per_adaptation_ms": 53.564,
+      "throughput_samples_per_sec": 625.7
+    }
+  },
+  "final_results": {
+    "adaptation_count": 213,
+    "test_mse": 0.4632534086704254
+  },
+  "parameters": {
+    "total_params": 71911
+  }
+}
+{"r3_extra": {"repo": "/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026_first_43a8c8d", "seed": 3, "base_lr": 0.001, "max_lr": 0.005, "min_lr": 0.0001, "paas": false, "pogt": false, "partial_adapt": false, "adjust_pred": false, "test_mse": 0.4632534086704254, "test_mae": 0.462196946144104, "n_windows": 3389, "n_batches": 71, "avg_batch_size": 47.732394366197184, "n_adapt_steps": 213}}
+### exit=0 2026-12-11 04:59:47

@@ -1,0 +1,26 @@
+{
+ "csv_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+ "rows_used": 52696,
+ "missing_code": -9999.0,
+ "n_missing": 81,
+ "sha256_z_filled": "d29861d4ec7329dfafedab0e3be6f23764dbfda1e38c2ac62a071b6b80c189db",
+ "sha256_valid_mask": "2694475ddbb02a9d31755f838bd032c4da6ab081e420d5303ab7940283e0ecdb",
+ "rule": "-9999 -> missing (NaN); train mean/std from valid train observations; model input = causal forward fill of standardized observations, leading gaps = median of valid training values (standardized); no back-fill / interpolation; training loss, validation early stopping, online adaptation losses and evaluation only on valid labels",
+ "split": {
+  "train": [
+   0,
+   36887
+  ],
+  "val": [
+   36887,
+   42157
+  ],
+  "test": [
+   42157,
+   52696
+  ]
+ },
+ "sha256_obs_standardized_nan": "99bc5f2e6471d4156ad6aa0a045b755b673d56f2c8d75810edaf6fa1e569db12",
+ "r2_sha256_z": "1c429b4fa7a259858aadd3c3fe8f308a479bdf762741f29016519218086055c5",
+ "missing_in_val_or_test": 0
+}

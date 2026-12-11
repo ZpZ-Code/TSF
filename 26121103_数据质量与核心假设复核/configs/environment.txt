@@ -1,0 +1,5 @@
+# Round 03 environment
+python 3.11.16 torch 2.6.0+cu124 numpy 1.26.4 pandas 2.2.3 scipy 1.17.1
+NVIDIA GeForce RTX 4080, 550.90.07
+venv: /data/datasets/zpz/warehouse/TSF/workspace/venv (--system-site-packages on /data/datasets/zpz/envs/TSI)
+CPU jobs: torch.set_num_threads(1), 26 worker processes; GPU only for backbone training and frozen-output caches (batch 512)

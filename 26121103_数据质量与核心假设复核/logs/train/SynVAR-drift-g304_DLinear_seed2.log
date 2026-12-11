@@ -1,0 +1,22 @@
+DLinear SynVAR-drift-g304 2 {'epoch': 1, 'train': 0.916857714043524, 'val': 0.7436122359766393}
+DLinear SynVAR-drift-g304 2 {'epoch': 2, 'train': 0.8233087744031634, 'val': 0.7205377180046165}
+DLinear SynVAR-drift-g304 2 {'epoch': 3, 'train': 0.8067641881175507, 'val': 0.7121891063146534}
+DLinear SynVAR-drift-g304 2 {'epoch': 4, 'train': 0.8009944674663974, 'val': 0.7072618196038514}
+DLinear SynVAR-drift-g304 2 {'epoch': 5, 'train': 0.7958633854873198, 'val': 0.7052507495578461}
+DLinear SynVAR-drift-g304 2 {'epoch': 6, 'train': 0.7946835523261163, 'val': 0.7034720274162178}
+DLinear SynVAR-drift-g304 2 {'epoch': 7, 'train': 0.7932122578298239, 'val': 0.7028480192570745}
+DLinear SynVAR-drift-g304 2 {'epoch': 8, 'train': 0.7914207774893682, 'val': 0.7025712764557686}
+DLinear SynVAR-drift-g304 2 {'epoch': 9, 'train': 0.7920854315721899, 'val': 0.701890930400156}
+DLinear SynVAR-drift-g304 2 {'epoch': 10, 'train': 0.7925098117132833, 'val': 0.70235966704203}
+DLinear SynVAR-drift-g304 2 {'epoch': 11, 'train': 0.7916726295213053, 'val': 0.7015280193372232}
+DLinear SynVAR-drift-g304 2 {'epoch': 12, 'train': 0.7924696794129852, 'val': 0.7017894503865841}
+DLinear SynVAR-drift-g304 2 {'epoch': 13, 'train': 0.7915635525732112, 'val': 0.7017845162287873}
+DLinear SynVAR-drift-g304 2 {'epoch': 14, 'train': 0.7914677208527586, 'val': 0.7020708434855091}
+DLinear SynVAR-drift-g304 2 {'epoch': 15, 'train': 0.7903496107660738, 'val': 0.701541811602334}
+DLinear SynVAR-drift-g304 2 {'epoch': 16, 'train': 0.7896367844782377, 'val': 0.7012107888908481}
+DLinear SynVAR-drift-g304 2 {'epoch': 17, 'train': 0.7902922558605223, 'val': 0.7017528866910319}
+DLinear SynVAR-drift-g304 2 {'epoch': 18, 'train': 0.7895811993376654, 'val': 0.7012614662814183}
+DLinear SynVAR-drift-g304 2 {'epoch': 19, 'train': 0.7897906617114419, 'val': 0.70140346316096}
+DLinear SynVAR-drift-g304 2 {'epoch': 20, 'train': 0.7907225919845409, 'val': 0.7019238373087117}
+DLinear SynVAR-drift-g304 2 {'epoch': 21, 'train': 0.7905989226542021, 'val': 0.701945836472493}
+{"dataset": "SynVAR-drift-g304", "backbone": "DLinear", "seed": 2, "epochs": 21, "best_val_mse": 0.7012107888908481, "test_mse_batch": 0.7038611287549692, "test_mae_batch": 0.6619967534744485, "n_params": 130368, "seconds": 24.9, "n_valid_labels": {"train": [811104, 811104, 811104, 811104, 811104, 811104, 811104], "val": [267360, 267360, 267360, 267360, 267360, 267360, 267360], "test": [267360, 267360, 267360, 267360, 267360, 267360, 267360]}, "n_label_elems": {"train": 811104, "val": 267360, "test": 267360}, "stream_info": {"seed": 304, "C": 7, "drift": true, "max_companion_radius_on_path": 0.8499999999999973, "sha256_z": "b3e050538e8bc35986135943d3ce57d147117d95103700ab83e1930c7b23445a"}, "device": "cuda:2"}

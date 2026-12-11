@@ -1,0 +1,4 @@
+### 2026-12-11 04:53:22 tag=R0z_frozen_H96 repo=/data/datasets/zpz/warehouse/TSF/workspace/external/COSA_ICLR2026 GPU=1
+### opts: DATA.BASE_DIR /data/datasets/zpz/warehouse/TSF/workspace/data_tafas/ DATA.NAME ETTh1 DATA.PRED_LEN 96 MODEL.NAME DLinear MODEL.pred_len 96 TRAIN.ENABLE False TRAIN.CHECKPOINT_DIR ./checkpoints/DLinear_tafasckpt/ETTh1_96/ TEST.ENABLE True TTA.ENABLE False RESULT_DIR ./results/COSA_r3_R0z_frozen/
+Calculating Errors:   0%|          | 0/81 [00:00<?, ?it/s]Calculating Errors:   2%|▏         | 2/81 [00:00<00:04, 16.28it/s]Calculating Errors:  28%|██▊       | 23/81 [00:00<00:00, 118.90it/s]Calculating Errors:  54%|█████▍    | 44/81 [00:00<00:00, 158.02it/s]Calculating Errors:  75%|███████▌  | 61/81 [00:00<00:00, 144.99it/s]Calculating Errors: 100%|██████████| 81/81 [00:00<00:00, 159.06it/s]Calculating Errors: 100%|██████████| 81/81 [00:00<00:00, 136.11it/s]
+### exit=0 2026-12-11 04:53:29

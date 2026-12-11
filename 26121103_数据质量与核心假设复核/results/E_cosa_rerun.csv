@@ -1,0 +1,85 @@
+run,group,variant,settings,H,seed,base_lr,n_batches,avg_batch_size,mse,mae,paper_mse,gap_to_paper,exit_code,log_file
+R0_F_lr0.001_s0,R0,COSA-F,HEAD@527c0fe; round-2 command: POGT/PARTIAL_ADAPT/ADJUST_PRED all True,96,0,0.001,71,47.73,0.463568,0.462279,0.4574,0.0062,0,logs/cosa_official_r3/R0_F_lr0.001_s0.log
+R0_P_lr0.001_s0,R0,COSA-P,HEAD@527c0fe; round-2 command: POGT/PARTIAL_ADAPT/ADJUST_PRED all True,96,0,0.001,134,25.29,0.46528,0.463627,0.4482,0.0171,0,logs/cosa_official_r3/R0_P_lr0.001_s0.log
+R0z_frozen_H96,R0z,Frozen,"HEAD@527c0fe Frozen (TTA off, TEST on)",96,,,,,0.4695,0.4662,0.4695,0.0,0,logs/cosa_official_r3/R0z_frozen_H96.log
+R1_F_lr0.001_s0,R1,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,0,0.001,71,47.73,0.462955,0.462035,0.4574,0.0056,0,logs/cosa_official_r3/R1_F_lr0.001_s0.log
+R1_F_lr0.001_s1,R1,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,1,0.001,71,47.73,0.462927,0.462033,0.4574,0.0055,0,logs/cosa_official_r3/R1_F_lr0.001_s1.log
+R1_F_lr0.001_s2,R1,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,2,0.001,71,47.73,0.462927,0.462036,0.4574,0.0055,0,logs/cosa_official_r3/R1_F_lr0.001_s2.log
+R1_F_lr0.001_s3,R1,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,3,0.001,71,47.73,0.462956,0.462045,0.4574,0.0056,0,logs/cosa_official_r3/R1_F_lr0.001_s3.log
+R1_F_lr0.001_s4,R1,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,4,0.001,71,47.73,0.462916,0.462024,0.4574,0.0055,0,logs/cosa_official_r3/R1_F_lr0.001_s4.log
+R1_F_lr0.001_s5,R1,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,5,0.001,71,47.73,0.462997,0.46206,0.4574,0.0056,0,logs/cosa_official_r3/R1_F_lr0.001_s5.log
+R1_F_lr0.001_s6,R1,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,6,0.001,71,47.73,0.462876,0.461998,0.4574,0.0055,0,logs/cosa_official_r3/R1_F_lr0.001_s6.log
+R1_F_lr0.001_s7,R1,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,7,0.001,71,47.73,0.462934,0.462058,0.4574,0.0055,0,logs/cosa_official_r3/R1_F_lr0.001_s7.log
+R1_F_lr0.001_s8,R1,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,8,0.001,71,47.73,0.462904,0.462037,0.4574,0.0055,0,logs/cosa_official_r3/R1_F_lr0.001_s8.log
+R1_F_lr0.001_s9,R1,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,9,0.001,71,47.73,0.462916,0.462024,0.4574,0.0055,0,logs/cosa_official_r3/R1_F_lr0.001_s9.log
+R1_P_lr0.001_s0,R1,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,0,0.001,134,25.29,0.461701,0.461391,0.4482,0.0135,0,logs/cosa_official_r3/R1_P_lr0.001_s0.log
+R1_P_lr0.001_s1,R1,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,1,0.001,134,25.29,0.46169,0.46139,0.4482,0.0135,0,logs/cosa_official_r3/R1_P_lr0.001_s1.log
+R1_P_lr0.001_s2,R1,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,2,0.001,134,25.29,0.461666,0.461372,0.4482,0.0135,0,logs/cosa_official_r3/R1_P_lr0.001_s2.log
+R1_P_lr0.001_s3,R1,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,3,0.001,134,25.29,0.461711,0.461394,0.4482,0.0135,0,logs/cosa_official_r3/R1_P_lr0.001_s3.log
+R1_P_lr0.001_s4,R1,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,4,0.001,134,25.29,0.461729,0.461412,0.4482,0.0135,0,logs/cosa_official_r3/R1_P_lr0.001_s4.log
+R1_P_lr0.001_s5,R1,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,5,0.001,134,25.29,0.461704,0.46139,0.4482,0.0135,0,logs/cosa_official_r3/R1_P_lr0.001_s5.log
+R1_P_lr0.001_s6,R1,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,6,0.001,134,25.29,0.461721,0.461399,0.4482,0.0135,0,logs/cosa_official_r3/R1_P_lr0.001_s6.log
+R1_P_lr0.001_s7,R1,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,7,0.001,134,25.29,0.461697,0.46139,0.4482,0.0135,0,logs/cosa_official_r3/R1_P_lr0.001_s7.log
+R1_P_lr0.001_s8,R1,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,8,0.001,134,25.29,0.461666,0.461375,0.4482,0.0135,0,logs/cosa_official_r3/R1_P_lr0.001_s8.log
+R1_P_lr0.001_s9,R1,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False (full GT only, delayed); BASE_LR 0.001",96,9,0.001,134,25.29,0.461738,0.461422,0.4482,0.0135,0,logs/cosa_official_r3/R1_P_lr0.001_s9.log
+R2_F_lr0.005_s0,R2,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,0,0.005,71,47.73,0.461407,0.46234,0.4574,0.004,0,logs/cosa_official_r3/R2_F_lr0.005_s0.log
+R2_F_lr0.005_s1,R2,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,1,0.005,71,47.73,0.461401,0.462342,0.4574,0.004,0,logs/cosa_official_r3/R2_F_lr0.005_s1.log
+R2_F_lr0.005_s2,R2,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,2,0.005,71,47.73,0.461369,0.462325,0.4574,0.004,0,logs/cosa_official_r3/R2_F_lr0.005_s2.log
+R2_F_lr0.005_s3,R2,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,3,0.005,71,47.73,0.461375,0.462346,0.4574,0.004,0,logs/cosa_official_r3/R2_F_lr0.005_s3.log
+R2_F_lr0.005_s4,R2,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,4,0.005,71,47.73,0.461338,0.46231,0.4574,0.0039,0,logs/cosa_official_r3/R2_F_lr0.005_s4.log
+R2_F_lr0.005_s5,R2,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,5,0.005,71,47.73,0.461341,0.462314,0.4574,0.0039,0,logs/cosa_official_r3/R2_F_lr0.005_s5.log
+R2_F_lr0.005_s6,R2,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,6,0.005,71,47.73,0.461464,0.462368,0.4574,0.0041,0,logs/cosa_official_r3/R2_F_lr0.005_s6.log
+R2_F_lr0.005_s7,R2,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,7,0.005,71,47.73,0.461349,0.462317,0.4574,0.0039,0,logs/cosa_official_r3/R2_F_lr0.005_s7.log
+R2_F_lr0.005_s8,R2,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,8,0.005,71,47.73,0.461384,0.46233,0.4574,0.004,0,logs/cosa_official_r3/R2_F_lr0.005_s8.log
+R2_F_lr0.005_s9,R2,COSA-F,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,9,0.005,71,47.73,0.461553,0.462389,0.4574,0.0042,0,logs/cosa_official_r3/R2_F_lr0.005_s9.log
+R2_P_lr0.005_s0,R2,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,0,0.005,134,25.29,0.472163,0.469053,0.4482,0.024,0,logs/cosa_official_r3/R2_P_lr0.005_s0.log
+R2_P_lr0.005_s1,R2,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,1,0.005,134,25.29,0.47205,0.469062,0.4482,0.0238,0,logs/cosa_official_r3/R2_P_lr0.005_s1.log
+R2_P_lr0.005_s2,R2,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,2,0.005,134,25.29,0.472097,0.469009,0.4482,0.0239,0,logs/cosa_official_r3/R2_P_lr0.005_s2.log
+R2_P_lr0.005_s3,R2,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,3,0.005,134,25.29,0.472176,0.469021,0.4482,0.024,0,logs/cosa_official_r3/R2_P_lr0.005_s3.log
+R2_P_lr0.005_s4,R2,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,4,0.005,134,25.29,0.472034,0.469049,0.4482,0.0238,0,logs/cosa_official_r3/R2_P_lr0.005_s4.log
+R2_P_lr0.005_s5,R2,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,5,0.005,134,25.29,0.472026,0.469046,0.4482,0.0238,0,logs/cosa_official_r3/R2_P_lr0.005_s5.log
+R2_P_lr0.005_s6,R2,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,6,0.005,134,25.29,0.472035,0.469046,0.4482,0.0238,0,logs/cosa_official_r3/R2_P_lr0.005_s6.log
+R2_P_lr0.005_s7,R2,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,7,0.005,134,25.29,0.47203,0.469049,0.4482,0.0238,0,logs/cosa_official_r3/R2_P_lr0.005_s7.log
+R2_P_lr0.005_s8,R2,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,8,0.005,134,25.29,0.472082,0.469072,0.4482,0.0239,0,logs/cosa_official_r3/R2_P_lr0.005_s8.log
+R2_P_lr0.005_s9,R2,COSA-P,"HEAD@527c0fe; PARTIAL_ADAPT False, ADJUST_PRED False; BASE_LR 0.005 (=eta_max)",96,9,0.005,134,25.29,0.472087,0.469052,0.4482,0.0239,0,logs/cosa_official_r3/R2_P_lr0.005_s9.log
+R3_F_lr0.001_s0,R3,COSA-F,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,0,0.001,71,47.73,0.463239,0.462187,0.4574,0.0058,0,logs/cosa_official_r3/R3_F_lr0.001_s0.log
+R3_F_lr0.001_s1,R3,COSA-F,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,1,0.001,71,47.73,0.463228,0.462186,0.4574,0.0058,0,logs/cosa_official_r3/R3_F_lr0.001_s1.log
+R3_F_lr0.001_s2,R3,COSA-F,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,2,0.001,71,47.73,0.463225,0.462187,0.4574,0.0058,0,logs/cosa_official_r3/R3_F_lr0.001_s2.log
+R3_F_lr0.001_s3,R3,COSA-F,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,3,0.001,71,47.73,0.463253,0.462197,0.4574,0.0059,0,logs/cosa_official_r3/R3_F_lr0.001_s3.log
+R3_F_lr0.001_s4,R3,COSA-F,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,4,0.001,71,47.73,0.463218,0.462177,0.4574,0.0058,0,logs/cosa_official_r3/R3_F_lr0.001_s4.log
+R3_F_lr0.001_s5,R3,COSA-F,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,5,0.001,71,47.73,0.463281,0.462211,0.4574,0.0059,0,logs/cosa_official_r3/R3_F_lr0.001_s5.log
+R3_F_lr0.001_s6,R3,COSA-F,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,6,0.001,71,47.73,0.463173,0.462149,0.4574,0.0058,0,logs/cosa_official_r3/R3_F_lr0.001_s6.log
+R3_F_lr0.001_s7,R3,COSA-F,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,7,0.001,71,47.73,0.463231,0.462203,0.4574,0.0058,0,logs/cosa_official_r3/R3_F_lr0.001_s7.log
+R3_F_lr0.001_s8,R3,COSA-F,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,8,0.001,71,47.73,0.463201,0.462183,0.4574,0.0058,0,logs/cosa_official_r3/R3_F_lr0.001_s8.log
+R3_F_lr0.001_s9,R3,COSA-F,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,9,0.001,71,47.73,0.46325,0.462197,0.4574,0.0058,0,logs/cosa_official_r3/R3_F_lr0.001_s9.log
+R3_P_lr0.001_s0,R3,COSA-P,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,0,0.001,134,25.29,0.46316,0.461941,0.4482,0.015,0,logs/cosa_official_r3/R3_P_lr0.001_s0.log
+R3_P_lr0.001_s1,R3,COSA-P,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,1,0.001,134,25.29,0.463156,0.461951,0.4482,0.015,0,logs/cosa_official_r3/R3_P_lr0.001_s1.log
+R3_P_lr0.001_s2,R3,COSA-P,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,2,0.001,134,25.29,0.463132,0.461924,0.4482,0.0149,0,logs/cosa_official_r3/R3_P_lr0.001_s2.log
+R3_P_lr0.001_s3,R3,COSA-P,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,3,0.001,134,25.29,0.463176,0.46195,0.4482,0.015,0,logs/cosa_official_r3/R3_P_lr0.001_s3.log
+R3_P_lr0.001_s4,R3,COSA-P,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,4,0.001,134,25.29,0.463166,0.461953,0.4482,0.015,0,logs/cosa_official_r3/R3_P_lr0.001_s4.log
+R3_P_lr0.001_s5,R3,COSA-P,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,5,0.001,134,25.29,0.463175,0.461954,0.4482,0.015,0,logs/cosa_official_r3/R3_P_lr0.001_s5.log
+R3_P_lr0.001_s6,R3,COSA-P,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,6,0.001,134,25.29,0.46319,0.461963,0.4482,0.015,0,logs/cosa_official_r3/R3_P_lr0.001_s6.log
+R3_P_lr0.001_s7,R3,COSA-P,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,7,0.001,134,25.29,0.463129,0.461923,0.4482,0.0149,0,logs/cosa_official_r3/R3_P_lr0.001_s7.log
+R3_P_lr0.001_s8,R3,COSA-P,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,8,0.001,134,25.29,0.463126,0.46192,0.4482,0.0149,0,logs/cosa_official_r3/R3_P_lr0.001_s8.log
+R3_P_lr0.001_s9,R3,COSA-P,"first commit 43a8c8d (immediate full-horizon update, no delay); BASE_LR 0.001",96,9,0.001,134,25.29,0.463175,0.461949,0.4482,0.015,0,logs/cosa_official_r3/R3_P_lr0.001_s9.log
+R3x_literal_SIMPLE_keys_F,R3x,COSA-F,first commit 43a8c8d; scripts/cosa.sh keys taken literally (TTA.SIMPLE.*),96,,,,,,,0.4574,,1,logs/cosa_official_r3/R3x_literal_SIMPLE_keys_F.log
+R4_F_lr0.005_s0,R4,COSA-F,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,0,0.005,71,47.73,0.463623,0.463309,0.4574,0.0062,0,logs/cosa_official_r3/R4_F_lr0.005_s0.log
+R4_F_lr0.005_s1,R4,COSA-F,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,1,0.005,71,47.73,0.463623,0.463314,0.4574,0.0062,0,logs/cosa_official_r3/R4_F_lr0.005_s1.log
+R4_F_lr0.005_s2,R4,COSA-F,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,2,0.005,71,47.73,0.463587,0.463295,0.4574,0.0062,0,logs/cosa_official_r3/R4_F_lr0.005_s2.log
+R4_F_lr0.005_s3,R4,COSA-F,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,3,0.005,71,47.73,0.463595,0.463309,0.4574,0.0062,0,logs/cosa_official_r3/R4_F_lr0.005_s3.log
+R4_F_lr0.005_s4,R4,COSA-F,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,4,0.005,71,47.73,0.463562,0.46328,0.4574,0.0062,0,logs/cosa_official_r3/R4_F_lr0.005_s4.log
+R4_F_lr0.005_s5,R4,COSA-F,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,5,0.005,71,47.73,0.463564,0.463282,0.4574,0.0062,0,logs/cosa_official_r3/R4_F_lr0.005_s5.log
+R4_F_lr0.005_s6,R4,COSA-F,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,6,0.005,71,47.73,0.463672,0.463341,0.4574,0.0063,0,logs/cosa_official_r3/R4_F_lr0.005_s6.log
+R4_F_lr0.005_s7,R4,COSA-F,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,7,0.005,71,47.73,0.463564,0.463288,0.4574,0.0062,0,logs/cosa_official_r3/R4_F_lr0.005_s7.log
+R4_F_lr0.005_s8,R4,COSA-F,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,8,0.005,71,47.73,0.463603,0.463303,0.4574,0.0062,0,logs/cosa_official_r3/R4_F_lr0.005_s8.log
+R4_F_lr0.005_s9,R4,COSA-F,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,9,0.005,71,47.73,0.463732,0.463355,0.4574,0.0063,0,logs/cosa_official_r3/R4_F_lr0.005_s9.log
+R4_P_lr0.005_s0,R4,COSA-P,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,0,0.005,134,25.29,0.474298,0.468596,0.4482,0.0261,0,logs/cosa_official_r3/R4_P_lr0.005_s0.log
+R4_P_lr0.005_s1,R4,COSA-P,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,1,0.005,134,25.29,0.474013,0.468459,0.4482,0.0258,0,logs/cosa_official_r3/R4_P_lr0.005_s1.log
+R4_P_lr0.005_s2,R4,COSA-P,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,2,0.005,134,25.29,0.474359,0.468634,0.4482,0.0262,0,logs/cosa_official_r3/R4_P_lr0.005_s2.log
+R4_P_lr0.005_s3,R4,COSA-P,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,3,0.005,134,25.29,0.474397,0.468648,0.4482,0.0262,0,logs/cosa_official_r3/R4_P_lr0.005_s3.log
+R4_P_lr0.005_s4,R4,COSA-P,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,4,0.005,134,25.29,0.473995,0.468454,0.4482,0.0258,0,logs/cosa_official_r3/R4_P_lr0.005_s4.log
+R4_P_lr0.005_s5,R4,COSA-P,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,5,0.005,134,25.29,0.474016,0.468465,0.4482,0.0258,0,logs/cosa_official_r3/R4_P_lr0.005_s5.log
+R4_P_lr0.005_s6,R4,COSA-P,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,6,0.005,134,25.29,0.474002,0.468452,0.4482,0.0258,0,logs/cosa_official_r3/R4_P_lr0.005_s6.log
+R4_P_lr0.005_s7,R4,COSA-P,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,7,0.005,134,25.29,0.474053,0.468501,0.4482,0.0259,0,logs/cosa_official_r3/R4_P_lr0.005_s7.log
+R4_P_lr0.005_s8,R4,COSA-P,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,8,0.005,134,25.29,0.474017,0.468451,0.4482,0.0258,0,logs/cosa_official_r3/R4_P_lr0.005_s8.log
+R4_P_lr0.005_s9,R4,COSA-P,first commit 43a8c8d; BASE_LR 0.005 (=eta_max),96,9,0.005,134,25.29,0.474161,0.468539,0.4482,0.026,0,logs/cosa_official_r3/R4_P_lr0.005_s9.log

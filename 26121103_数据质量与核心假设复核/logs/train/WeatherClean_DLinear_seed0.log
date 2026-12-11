@@ -1,0 +1,17 @@
+DLinear WeatherClean 0 {'epoch': 1, 'train': 0.40974462587866634, 'val': 0.47557135140344636}
+DLinear WeatherClean 0 {'epoch': 2, 'train': 0.3850525026745082, 'val': 0.4749122789873045}
+DLinear WeatherClean 0 {'epoch': 3, 'train': 0.3837544506850558, 'val': 0.47382348031868243}
+DLinear WeatherClean 0 {'epoch': 4, 'train': 0.3832207157532928, 'val': 0.47339964463039647}
+DLinear WeatherClean 0 {'epoch': 5, 'train': 0.3830128079507409, 'val': 0.47198842495243365}
+DLinear WeatherClean 0 {'epoch': 6, 'train': 0.3831439067833515, 'val': 0.47288263749604614}
+DLinear WeatherClean 0 {'epoch': 7, 'train': 0.3831177576597559, 'val': 0.4753560950424982}
+DLinear WeatherClean 0 {'epoch': 8, 'train': 0.3830200505381262, 'val': 0.4729394587413015}
+DLinear WeatherClean 0 {'epoch': 9, 'train': 0.38302647018681835, 'val': 0.4732083202660719}
+DLinear WeatherClean 0 {'epoch': 10, 'train': 0.38309406206167534, 'val': 0.47192549766421765}
+DLinear WeatherClean 0 {'epoch': 11, 'train': 0.3829230860862167, 'val': 0.4707613480741028}
+DLinear WeatherClean 0 {'epoch': 12, 'train': 0.38296020223080907, 'val': 0.4713835230744623}
+DLinear WeatherClean 0 {'epoch': 13, 'train': 0.3828736381663678, 'val': 0.4751961609359424}
+DLinear WeatherClean 0 {'epoch': 14, 'train': 0.3828633552228948, 'val': 0.47345992139873766}
+DLinear WeatherClean 0 {'epoch': 15, 'train': 0.38305500565090245, 'val': 0.47479990035183506}
+DLinear WeatherClean 0 {'epoch': 16, 'train': 0.38296610106574536, 'val': 0.47323999264938466}
+{"dataset": "WeatherClean", "backbone": "DLinear", "seed": 0, "epochs": 16, "best_val_mse": 0.4707613480741028, "test_mse_batch": 0.21770676553503368, "test_mae_batch": 0.25543661193445066, "n_params": 391104, "seconds": 163.7, "n_valid_labels": {"train": [3522816, 3522816, 3522816, 3522816, 3522816, 3522816, 3522816, 3522816, 3522816, 3522816, 3522816, 3522720, 3522816, 3522816, 3522816, 3522816, 3522816, 3522816, 3519936, 3522816, 3518016], "val": [496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800, 496800], "test": [1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624, 1002624]}, "n_label_elems": {"train": 3522816, "val": 496800, "test": 1002624}, "stream_info": {"csv_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63", "rows_used": 52696, "missing_code": -9999.0, "n_missing": 81, "sha256_z_filled": "d29861d4ec7329dfafedab0e3be6f23764dbfda1e38c2ac62a071b6b80c189db", "sha256_valid_mask": "2694475ddbb02a9d31755f838bd032c4da6ab081e420d5303ab7940283e0ecdb"}, "device": "cuda:0"}
