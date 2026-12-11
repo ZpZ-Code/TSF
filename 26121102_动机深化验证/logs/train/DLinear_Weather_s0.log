@@ -1,0 +1,17 @@
+DLinear Weather 0 {'epoch': 1, 'train': 0.4793724488038635, 'val': 0.4089454953106129}
+DLinear Weather 0 {'epoch': 2, 'train': 0.44246401541739805, 'val': 0.4099616702401321}
+DLinear Weather 0 {'epoch': 3, 'train': 0.436071001382655, 'val': 0.4090478354624358}
+DLinear Weather 0 {'epoch': 4, 'train': 0.4331568474605524, 'val': 0.4083775680725692}
+DLinear Weather 0 {'epoch': 5, 'train': 0.43171580239663143, 'val': 0.406923442940324}
+DLinear Weather 0 {'epoch': 6, 'train': 0.43165600652894076, 'val': 0.40684067213574615}
+DLinear Weather 0 {'epoch': 7, 'train': 0.43149165746850004, 'val': 0.40950978056436194}
+DLinear Weather 0 {'epoch': 8, 'train': 0.4331686380432873, 'val': 0.40741162656028346}
+DLinear Weather 0 {'epoch': 9, 'train': 0.43177725200765227, 'val': 0.40818415201036634}
+DLinear Weather 0 {'epoch': 10, 'train': 0.4324419274147379, 'val': 0.40662536588331993}
+DLinear Weather 0 {'epoch': 11, 'train': 0.43187631656276226, 'val': 0.4059684924364145}
+DLinear Weather 0 {'epoch': 12, 'train': 0.43153499749583235, 'val': 0.4061647011109194}
+DLinear Weather 0 {'epoch': 13, 'train': 0.4328874148921684, 'val': 0.4098318996038935}
+DLinear Weather 0 {'epoch': 14, 'train': 0.433012006434414, 'val': 0.4078990470184778}
+DLinear Weather 0 {'epoch': 15, 'train': 0.43208497461541606, 'val': 0.4096651669644055}
+DLinear Weather 0 {'epoch': 16, 'train': 0.4315936943639446, 'val': 0.4081505098029172}
+{"dataset": "Weather", "backbone": "DLinear", "seed": 0, "epochs": 16, "best_val_mse": 0.4059684924364145, "test_mse_batch": 0.16189551067774943, "test_mae_batch": 0.20544599675807823, "n_params": 391104, "seconds": 148.7, "stream_info": {"csv_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63", "rows_used": 52696}, "device": "cuda:0"}

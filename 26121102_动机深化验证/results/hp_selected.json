@@ -1,0 +1,134 @@
+{
+ "P0-ETTh1-DLinear": {
+  "Frozen": {},
+  "Frozen-filter": {},
+  "Naive": {
+   "lr": 3.3333333333333337e-06
+  },
+  "Huber-indepLR": {
+   "lr": 1e-05,
+   "delta": 0.1
+  },
+  "Naive-indep": {
+   "lr": 1.1111111111111112e-06
+  },
+  "TAFAS-Full": {
+   "lr": 0.001
+  },
+  "COSA-Full": {
+   "lr": 0.001
+  },
+  "COSA-Partial": {
+   "lr": 1.1111111111111112e-05
+  },
+  "COSA-Full2x": {
+   "lr": 1.1111111111111112e-05
+  },
+  "TAFAS-Partial": {
+   "lr": 0.001
+  },
+  "TAFAS-Full2x": {
+   "lr": 0.001
+  },
+  "Huber-sameLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 0.1
+  },
+  "Naive-filter": {
+   "lr": 3.3333333333333337e-06
+  }
+ },
+ "P0-Weather-DLinear": {
+  "Frozen": {},
+  "Frozen-filter": {},
+  "Naive": {
+   "lr": 3.3333333333333337e-06
+  },
+  "Huber-indepLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 1.0
+  },
+  "COSA-Full": {
+   "lr": 0.003
+  },
+  "Naive-indep": {
+   "lr": 1e-05
+  },
+  "COSA-Full2x": {
+   "lr": 0.001
+  },
+  "COSA-Partial": {
+   "lr": 0.001
+  },
+  "TAFAS-Full": {
+   "lr": 0.003
+  },
+  "TAFAS-Partial": {
+   "lr": 0.001
+  },
+  "TAFAS-Full2x": {
+   "lr": 0.001
+  },
+  "Huber-sameLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 1.0
+  },
+  "Naive-filter": {
+   "lr": 3.3333333333333337e-06
+  }
+ },
+ "P1-ETTh1-iTransformer": {
+  "Frozen": {},
+  "Frozen-filter": {},
+  "Naive": {
+   "lr": 3.3333333333333337e-06
+  },
+  "Huber-indepLR": {
+   "lr": 1e-05,
+   "delta": 0.1
+  },
+  "Naive-indep": {
+   "lr": 1.1111111111111112e-06
+  },
+  "COSA-Full": {
+   "lr": 0.0001
+  },
+  "TAFAS-Full": {
+   "lr": 0.003
+  },
+  "Huber-sameLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 0.1
+  },
+  "Naive-filter": {
+   "lr": 3.3333333333333337e-06
+  }
+ },
+ "P2-Weather-iTransformer": {
+  "Frozen": {},
+  "Frozen-filter": {},
+  "Naive": {
+   "lr": 3.3333333333333337e-06
+  },
+  "Huber-indepLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 1.0
+  },
+  "COSA-Full": {
+   "lr": 0.003
+  },
+  "Naive-indep": {
+   "lr": 1e-05
+  },
+  "TAFAS-Full": {
+   "lr": 0.003
+  },
+  "Huber-sameLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 1.0
+  },
+  "Naive-filter": {
+   "lr": 3.3333333333333337e-06
+  }
+ }
+}

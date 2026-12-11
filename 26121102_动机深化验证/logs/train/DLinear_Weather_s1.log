@@ -1,0 +1,14 @@
+DLinear Weather 1 {'epoch': 1, 'train': 0.4822135554684995, 'val': 0.41129232856651615}
+DLinear Weather 1 {'epoch': 2, 'train': 0.4432047691183223, 'val': 0.4079581229279592}
+DLinear Weather 1 {'epoch': 3, 'train': 0.4359128880428105, 'val': 0.40581493966519655}
+DLinear Weather 1 {'epoch': 4, 'train': 0.43306929802437694, 'val': 0.4067952949471858}
+DLinear Weather 1 {'epoch': 5, 'train': 0.43190640047556017, 'val': 0.4076350460282115}
+DLinear Weather 1 {'epoch': 6, 'train': 0.43149095293432993, 'val': 0.40665701467816645}
+DLinear Weather 1 {'epoch': 7, 'train': 0.43153772113734423, 'val': 0.407769069515135}
+DLinear Weather 1 {'epoch': 8, 'train': 0.4314605945182594, 'val': 0.40537640096768124}
+DLinear Weather 1 {'epoch': 9, 'train': 0.43203058498765534, 'val': 0.4094737572322986}
+DLinear Weather 1 {'epoch': 10, 'train': 0.4319916346762654, 'val': 0.40922715825853917}
+DLinear Weather 1 {'epoch': 11, 'train': 0.43151398810463915, 'val': 0.4077815772057238}
+DLinear Weather 1 {'epoch': 12, 'train': 0.43198146585388053, 'val': 0.4091716287626225}
+DLinear Weather 1 {'epoch': 13, 'train': 0.4316447724033316, 'val': 0.40829316245623776}
+{"dataset": "Weather", "backbone": "DLinear", "seed": 1, "epochs": 13, "best_val_mse": 0.40537640096768124, "test_mse_batch": 0.16195024586585988, "test_mae_batch": 0.20552424177796746, "n_params": 391104, "seconds": 125.3, "stream_info": {"csv_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63", "rows_used": 52696}, "device": "cuda:1"}

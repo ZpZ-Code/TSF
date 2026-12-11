@@ -1,0 +1,21 @@
+DLinear ETTh1 0 {'epoch': 1, 'train': 0.40976930224805846, 'val': 0.7141004036825682}
+DLinear ETTh1 0 {'epoch': 2, 'train': 0.35782983243689503, 'val': 0.6992484927024557}
+DLinear ETTh1 0 {'epoch': 3, 'train': 0.3546094128063747, 'val': 0.6996804130967075}
+DLinear ETTh1 0 {'epoch': 4, 'train': 0.3514434123845925, 'val': 0.7013874521946065}
+DLinear ETTh1 0 {'epoch': 5, 'train': 0.3493386793853645, 'val': 0.6955365449941758}
+DLinear ETTh1 0 {'epoch': 6, 'train': 0.3475001241479601, 'val': 0.6935543097154986}
+DLinear ETTh1 0 {'epoch': 7, 'train': 0.3470170652507839, 'val': 0.6995983587204518}
+DLinear ETTh1 0 {'epoch': 8, 'train': 0.3444497280551079, 'val': 0.6944892762634115}
+DLinear ETTh1 0 {'epoch': 9, 'train': 0.34429615086182613, 'val': 0.6920867025031793}
+DLinear ETTh1 0 {'epoch': 10, 'train': 0.358055475511049, 'val': 0.6893264315235744}
+DLinear ETTh1 0 {'epoch': 11, 'train': 0.3488708263949344, 'val': 0.694584496742621}
+DLinear ETTh1 0 {'epoch': 12, 'train': 0.34377114250695795, 'val': 0.6927486185193051}
+DLinear ETTh1 0 {'epoch': 13, 'train': 0.34421090143067495, 'val': 0.6912638586382993}
+DLinear ETTh1 0 {'epoch': 14, 'train': 0.3441835135445559, 'val': 0.6883063173583505}
+DLinear ETTh1 0 {'epoch': 15, 'train': 0.3440992310083002, 'val': 0.6868949395077263}
+DLinear ETTh1 0 {'epoch': 16, 'train': 0.34620210819674613, 'val': 0.6904069578137022}
+DLinear ETTh1 0 {'epoch': 17, 'train': 0.34313189568824337, 'val': 0.694050839608313}
+DLinear ETTh1 0 {'epoch': 18, 'train': 0.3444980564422177, 'val': 0.7003888153913663}
+DLinear ETTh1 0 {'epoch': 19, 'train': 0.3442602583340236, 'val': 0.6919529542664519}
+DLinear ETTh1 0 {'epoch': 20, 'train': 0.3440555466296978, 'val': 0.6939267447048388}
+{"dataset": "ETTh1", "backbone": "DLinear", "seed": 0, "epochs": 20, "best_val_mse": 0.6868949395077263, "test_mse_batch": 0.3887963163798677, "test_mae_batch": 0.39319887502872, "n_params": 130368, "seconds": 19.4, "stream_info": {"csv_sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066", "rows_used": 14400}, "device": "cuda:0"}

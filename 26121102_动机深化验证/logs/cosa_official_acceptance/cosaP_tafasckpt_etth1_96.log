@@ -1,0 +1,44 @@
+{
+  "model": "SimpleAdapter",
+  "time_statistics": {
+    "adapter_operations": {
+      "context_generation_ms": 0.204,
+      "adapter_forward_pass_ms": 1.272,
+      "final_prediction_ms": 1.363,
+      "total_adapter_operation_ms": 2.839
+    },
+    "adaptation_training": {
+      "loss_computation_ms": 1.276,
+      "backward_update_ms": 7.863,
+      "per_adaptation_step_ms": 10.896,
+      "total_per_batch_ms": 32.693,
+      "adaptation_steps": 3,
+      "pogt": true,
+      "full_gt_adaptation_ms": 31.697,
+      "full_gt_adaptation_count": 129,
+      "partial_gt_adaptation_ms": 33.652,
+      "partial_gt_adaptation_count": 134,
+      "pending_at_teardown": 5
+    },
+    "other_operations": {
+      "base_model_prediction_ms": 2.91,
+      "buffer_update_ms": 0.146,
+      "metric_computation_ms": 0.617,
+      "paas_period_calculation_ms": 1.345
+    },
+    "overall_stats": {
+      "total_time_seconds": 10.51,
+      "total_adaptations": 789,
+      "avg_time_per_adaptation_ms": 32.693,
+      "throughput_samples_per_sec": 322.4
+    }
+  },
+  "final_results": {
+    "adaptation_count": 789,
+    "test_mse": 0.4652795195579529
+  },
+  "parameters": {
+    "total_params": 71911
+  }
+}
+Calculating Errors:   0%|          | 0/81 [00:00<?, ?it/s]Calculating Errors:   2%|▏         | 2/81 [00:00<00:05, 15.42it/s]Calculating Errors:  19%|█▊        | 15/81 [00:00<00:00, 72.27it/s]Calculating Errors:  43%|████▎     | 35/81 [00:00<00:00, 122.84it/s]Calculating Errors:  70%|███████   | 57/81 [00:00<00:00, 152.05it/s]Calculating Errors:  93%|█████████▎| 75/81 [00:00<00:00, 160.92it/s]Calculating Errors: 100%|██████████| 81/81 [00:00<00:00, 130.96it/s]

@@ -1,0 +1,9 @@
+DLinear Weather 2 {'epoch': 1, 'train': 0.4806290595217864, 'val': 0.40955337036497874}
+DLinear Weather 2 {'epoch': 2, 'train': 0.4430825716786684, 'val': 0.41023809608054046}
+DLinear Weather 2 {'epoch': 3, 'train': 0.43595615532963117, 'val': 0.40721598812758797}
+DLinear Weather 2 {'epoch': 4, 'train': 0.43309928263936726, 'val': 0.41112052721494946}
+DLinear Weather 2 {'epoch': 5, 'train': 0.432152749068438, 'val': 0.40733559353897686}
+DLinear Weather 2 {'epoch': 6, 'train': 0.43139590019236873, 'val': 0.4119424233247546}
+DLinear Weather 2 {'epoch': 7, 'train': 0.43159791762301314, 'val': 0.4078399405001534}
+DLinear Weather 2 {'epoch': 8, 'train': 0.4314837766752841, 'val': 0.4116744030283397}
+{"dataset": "Weather", "backbone": "DLinear", "seed": 2, "epochs": 8, "best_val_mse": 0.40721598812758797, "test_mse_batch": 0.16259050945260115, "test_mae_batch": 0.20596206113194693, "n_params": 391104, "seconds": 78.3, "stream_info": {"csv_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63", "rows_used": 52696}, "device": "cuda:2"}

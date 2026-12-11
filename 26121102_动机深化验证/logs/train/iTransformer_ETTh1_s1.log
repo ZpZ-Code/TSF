@@ -1,0 +1,11 @@
+iTransformer ETTh1 1 {'epoch': 1, 'train': 0.41919125910058164, 'val': 0.7127498199157637}
+iTransformer ETTh1 1 {'epoch': 2, 'train': 0.37042098752025404, 'val': 0.6977471290882544}
+iTransformer ETTh1 1 {'epoch': 3, 'train': 0.36249095506288787, 'val': 0.6907396168956249}
+iTransformer ETTh1 1 {'epoch': 4, 'train': 0.3590037901744698, 'val': 0.6888761979734387}
+iTransformer ETTh1 1 {'epoch': 5, 'train': 0.35703329866131145, 'val': 0.6864047255038686}
+iTransformer ETTh1 1 {'epoch': 6, 'train': 0.3562768627748345, 'val': 0.686790441392558}
+iTransformer ETTh1 1 {'epoch': 7, 'train': 0.35558660937981174, 'val': 0.6863037485072294}
+iTransformer ETTh1 1 {'epoch': 8, 'train': 0.35545943056543666, 'val': 0.6859401298810592}
+iTransformer ETTh1 1 {'epoch': 9, 'train': 0.35525736991654744, 'val': 0.6858327388967257}
+iTransformer ETTh1 1 {'epoch': 10, 'train': 0.3553110249340534, 'val': 0.6857807215191395}
+{"dataset": "ETTh1", "backbone": "iTransformer", "seed": 1, "epochs": 10, "best_val_mse": 0.6857807215191395, "test_mse_batch": 0.39030136182755193, "test_mae_batch": 0.406332519823459, "n_params": 841568, "seconds": 34.7, "stream_info": {"csv_sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066", "rows_used": 14400}, "device": "cuda:1"}

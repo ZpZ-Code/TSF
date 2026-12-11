@@ -1,0 +1,43 @@
+{
+  "model": "SimpleAdapter",
+  "time_statistics": {
+    "adapter_operations": {
+      "context_generation_ms": 0.196,
+      "adapter_forward_pass_ms": 1.066,
+      "final_prediction_ms": 1.081,
+      "total_adapter_operation_ms": 2.343
+    },
+    "adaptation_training": {
+      "loss_computation_ms": 1.044,
+      "backward_update_ms": 7.14,
+      "per_adaptation_step_ms": 9.705,
+      "total_per_batch_ms": 29.119,
+      "adaptation_steps": 3,
+      "pogt": true,
+      "full_gt_adaptation_ms": 28.638,
+      "full_gt_adaptation_count": 129,
+      "partial_gt_adaptation_ms": 29.582,
+      "partial_gt_adaptation_count": 134,
+      "pending_at_teardown": 5
+    },
+    "other_operations": {
+      "base_model_prediction_ms": 2.271,
+      "buffer_update_ms": 0.137,
+      "metric_computation_ms": 0.614,
+      "paas_period_calculation_ms": 1.191
+    },
+    "overall_stats": {
+      "total_time_seconds": 9.18,
+      "total_adaptations": 789,
+      "avg_time_per_adaptation_ms": 29.119,
+      "throughput_samples_per_sec": 369.1
+    }
+  },
+  "final_results": {
+    "adaptation_count": 789,
+    "test_mse": 0.4920322895050049
+  },
+  "parameters": {
+    "total_params": 71911
+  }
+}

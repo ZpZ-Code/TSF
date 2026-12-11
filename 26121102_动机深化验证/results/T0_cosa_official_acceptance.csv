@@ -1,0 +1,9 @@
+horizon,variant,base_lr,frozen_mse,paper_frozen,official_mse,paper_mse,rel_gain_pct,paper_rel_gain_pct,abs_gap_to_paper,log
+96,COSA-F,0.001,0.4695,0.4695,0.4636,0.4574,1.26,2.58,0.0062,cosaF_tafasckpt_etth1_96.log
+96,COSA-P,0.001,0.4695,0.4695,0.4653,0.4482,0.89,4.54,0.0171,cosaP_tafasckpt_etth1_96.log
+720,COSA-F,0.001,0.7117,0.7117,0.6842,0.6107,3.86,14.19,0.0735,cosaF_tafasckpt_etth1_720.log
+720,COSA-P,0.001,0.7117,0.7117,0.6843,0.5896,3.85,17.16,0.0947,cosaP_tafasckpt_etth1_720.log
+96,COSA-F,0.005,0.4695,0.4695,0.4713,0.4574,-0.38,2.58,0.0139,cosaF_tafasckpt_lr0.005_etth1_96.log
+96,COSA-P,0.005,0.4695,0.4695,0.4920,0.4482,-4.79,4.54,0.0438,cosaP_tafasckpt_lr0.005_etth1_96.log
+720,COSA-F,0.005,0.7117,0.7117,0.6928,0.6107,2.66,14.19,0.0821,cosaF_tafasckpt_lr0.005_etth1_720.log
+720,COSA-P,0.005,0.7117,0.7117,0.7314,0.5896,-2.77,17.16,0.1418,cosaP_tafasckpt_lr0.005_etth1_720.log

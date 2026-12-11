@@ -1,0 +1,7 @@
+iTransformer Weather 1 {'epoch': 1, 'train': 0.49892106169857486, 'val': 0.45660271365459176}
+iTransformer Weather 1 {'epoch': 2, 'train': 0.44829555912947777, 'val': 0.43714969873410064}
+iTransformer Weather 1 {'epoch': 3, 'train': 0.43325250810353544, 'val': 0.4236982212574165}
+iTransformer Weather 1 {'epoch': 4, 'train': 0.42558731428667723, 'val': 0.42656122004489444}
+iTransformer Weather 1 {'epoch': 5, 'train': 0.42164356686681975, 'val': 0.42452161794937}
+iTransformer Weather 1 {'epoch': 6, 'train': 0.4196871069973468, 'val': 0.4248964344648009}
+{"dataset": "Weather", "backbone": "iTransformer", "seed": 1, "epochs": 6, "best_val_mse": 0.4236982212574165, "test_mse_batch": 0.17583605689355655, "test_mae_batch": 0.21586734310953773, "n_params": 4833888, "seconds": 132.3, "stream_info": {"csv_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63", "rows_used": 52696}, "device": "cuda:1"}

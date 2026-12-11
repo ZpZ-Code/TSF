@@ -1,0 +1,13 @@
+t01_guard_blocks_future_reads	PASS	
+t02_prefix_invariance_and_future_perturbation	PASS	
+t03_reference_replacement	PASS	
+t04_no_rewrite_and_hashes	PASS	
+t05_backbone_frozen	PASS	
+t06_feedback_legality_full_and_partial	PASS	
+t07_block_schedule_and_partial_timing	PASS	
+t08_drain_audit_is_exact_switch_test	PASS	
+t09_probe_uses_independent_copies	PASS	
+t10_calendar_features_match_official	PASS	
+t11_filter_is_causal	PASS	
+t12_batched_backbone_outputs_equal_on_demand	PASS	
+12/12 passed

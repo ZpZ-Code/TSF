@@ -1,0 +1,20 @@
+python: 3.11.16
+torch 2.6.0+cu124 | numpy 1.26.4 | pandas 2.2.3 | sklearn 1.6.1 | matplotlib 3.10.1
+base env: /data/datasets/zpz/envs/TSI (reused, unmodified) + venv --system-site-packages with yacs, einops, wandb (needed only by upstream TAFAS/COSA code)
+einops==0.8.2
+wandb==0.31.3
+yacs==0.1.8
+GPU used only for backbone training and upstream reproductions: NVIDIA GeForce RTX 4080
+online runs: CPU, torch.set_num_threads(1) per worker, 20 workers
+
+upstream commits:
+  SensorFault-Bench f8f99f57d98e0f4780003a3c5512370e185b2aa6
+  TAFAS 139bf980671da4daad728a0fc21d8df508b9203d
+  COSA_ICLR2026 527c0feb9e997dd85af485ee027616b446e4ae77
+ETTh1.csv sha256: f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066 (https://raw.githubusercontent.com/zhouhaoyi/ETDataset/main/ETT-small/ETTh1.csv)
+
+# Round 02 additions
+iTransformer: thuml/iTransformer @ c2426e68ca13f74aaec08045c5c724d8ad328124 (official source, imported; reformer_pytorch import-only shim)
+GPU (3x RTX 4080): backbone training (DLinear / iTransformer, 3 seeds each) and batched frozen-backbone outputs (y0 cache)
+online runs: CPU, torch.set_num_threads(1) per worker, 32-36 workers (shared machine)
+Weather: THUML Time-Series-Library weather/weather.csv (sha256 in results/raw_checksums.csv)

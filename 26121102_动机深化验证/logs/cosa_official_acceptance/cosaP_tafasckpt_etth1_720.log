@@ -1,0 +1,44 @@
+{
+  "model": "SimpleAdapter",
+  "time_statistics": {
+    "adapter_operations": {
+      "context_generation_ms": 0.182,
+      "adapter_forward_pass_ms": 1.128,
+      "final_prediction_ms": 1.182,
+      "total_adapter_operation_ms": 2.492
+    },
+    "adaptation_training": {
+      "loss_computation_ms": 1.153,
+      "backward_update_ms": 7.305,
+      "per_adaptation_step_ms": 10.084,
+      "total_per_batch_ms": 30.259,
+      "adaptation_steps": 3,
+      "pogt": true,
+      "full_gt_adaptation_ms": 28.314,
+      "full_gt_adaptation_count": 79,
+      "partial_gt_adaptation_ms": 31.668,
+      "partial_gt_adaptation_count": 109,
+      "pending_at_teardown": 30
+    },
+    "other_operations": {
+      "base_model_prediction_ms": 2.653,
+      "buffer_update_ms": 0.188,
+      "metric_computation_ms": 0.651,
+      "paas_period_calculation_ms": 1.445
+    },
+    "overall_stats": {
+      "total_time_seconds": 7.63,
+      "total_adaptations": 564,
+      "avg_time_per_adaptation_ms": 30.259,
+      "throughput_samples_per_sec": 362.2
+    }
+  },
+  "final_results": {
+    "adaptation_count": 564,
+    "test_mse": 0.6842654943466187
+  },
+  "parameters": {
+    "total_params": 3684247
+  }
+}
+Calculating Errors:   0%|          | 0/76 [00:00<?, ?it/s]Calculating Errors:   1%|▏         | 1/76 [00:00<00:11,  6.55it/s]Calculating Errors:  11%|█         | 8/76 [00:00<00:01, 35.60it/s]Calculating Errors:  22%|██▏       | 17/76 [00:00<00:01, 56.42it/s]Calculating Errors:  33%|███▎      | 25/76 [00:00<00:00, 64.33it/s]Calculating Errors:  42%|████▏     | 32/76 [00:00<00:00, 65.56it/s]Calculating Errors:  53%|█████▎    | 40/76 [00:00<00:00, 67.39it/s]Calculating Errors:  63%|██████▎   | 48/76 [00:00<00:00, 70.06it/s]Calculating Errors:  74%|███████▎  | 56/76 [00:00<00:00, 72.62it/s]Calculating Errors:  84%|████████▍ | 64/76 [00:00<00:00, 74.09it/s]Calculating Errors:  97%|█████████▋| 74/76 [00:01<00:00, 77.69it/s]Calculating Errors: 100%|██████████| 76/76 [00:01<00:00, 65.74it/s]

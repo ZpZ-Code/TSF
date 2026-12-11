@@ -1,0 +1,89 @@
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:91: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_fault_ch"] = float(d[:, ev.channel].mean())
+/data/datasets/zpz/envs/TSI/lib/python3.11/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:92: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_healthy"] = float(d[:, healthy].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:93: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_all"] = float(d.mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:95: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_clean_mse_all"] = float(ec[sl].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:91: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_fault_ch"] = float(d[:, ev.channel].mean())
+/data/datasets/zpz/envs/TSI/lib/python3.11/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:92: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_healthy"] = float(d[:, healthy].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:93: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_all"] = float(d.mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:95: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_clean_mse_all"] = float(ec[sl].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:91: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_fault_ch"] = float(d[:, ev.channel].mean())
+/data/datasets/zpz/envs/TSI/lib/python3.11/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:92: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_healthy"] = float(d[:, healthy].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:93: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_all"] = float(d.mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:95: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_clean_mse_all"] = float(ec[sl].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:91: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_fault_ch"] = float(d[:, ev.channel].mean())
+/data/datasets/zpz/envs/TSI/lib/python3.11/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:92: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_healthy"] = float(d[:, healthy].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:93: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_all"] = float(d.mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:95: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_clean_mse_all"] = float(ec[sl].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:91: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_fault_ch"] = float(d[:, ev.channel].mean())
+/data/datasets/zpz/envs/TSI/lib/python3.11/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:92: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_healthy"] = float(d[:, healthy].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:93: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_all"] = float(d.mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:95: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_clean_mse_all"] = float(ec[sl].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:91: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_fault_ch"] = float(d[:, ev.channel].mean())
+/data/datasets/zpz/envs/TSI/lib/python3.11/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:92: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_healthy"] = float(d[:, healthy].mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:93: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_all"] = float(d.mean())
+/data/datasets/zpz/warehouse/TSF/审阅/26121102_动机深化验证/code/r1_drain_recompute.py:95: RuntimeWarning: Mean of empty slice.
+  row[f"{lab}_post_clean_mse_all"] = float(ec[sl].mean())
+                                        drain_delay_vs_nominal  nominal_post_all  actual_post_all
+stream        method     scenario                                                                
+ETTh1         COSA-Full  Both                       255.333333      5.794392e-08     8.258621e-10
+                         Feedback-only              255.333333     -1.362157e-07    -6.973399e-08
+                         Input-only                  13.666667     -2.676313e-08     2.914561e-07
+              Naive      Both                         0.000000      2.776701e-05     2.776701e-05
+                         Feedback-only              -96.000000     -5.026895e-04     8.951965e-04
+                         Input-only                   0.000000      1.422580e-03     1.422580e-03
+              TAFAS-Full Both                        13.666667     -3.821721e-06     1.015165e-06
+                         Feedback-only              -86.333333     -3.796153e-05     2.392714e-05
+                         Input-only                  13.666667      2.220893e-05     1.426972e-05
+SynVAR-drift  COSA-Full  Both                       269.666667      5.504016e-04     3.354112e-04
+                         Feedback-only              269.666667      7.989111e-04     1.715952e-03
+                         Input-only                  13.666667      1.469154e-04    -5.029424e-04
+              Naive      Both                         0.000000     -5.650628e-04    -5.650628e-04
+                         Feedback-only              -96.000000     -1.342885e-03    -3.542782e-04
+                         Input-only                   0.000000      1.309330e-03     1.309330e-03
+              TAFAS-Full Both                        13.666667      3.076589e-04     4.152823e-04
+                         Feedback-only              -86.333333      2.063453e-05    -2.488260e-04
+                         Input-only                  13.666667      3.214650e-04     2.341503e-04
+SynVAR-stable COSA-Full  Both                       224.333333      8.396676e-04     1.843293e-03
+                         Feedback-only              224.333333     -1.598267e-03    -1.246398e-04
+                         Input-only                  33.000000     -1.151750e-04    -5.888765e-05
+              Naive      Both                         0.000000     -2.531047e-04    -2.531047e-04
+                         Feedback-only              -96.000000     -4.654789e-04     3.255052e-05
+                         Input-only                   0.000000      4.246706e-04     4.246706e-04
+              TAFAS-Full Both                        33.000000      2.318108e-04     2.581742e-04
+                         Feedback-only              -82.666667     -7.977155e-04     2.477871e-04
+                         Input-only                  33.000000     -7.611914e-05    -8.365324e-05

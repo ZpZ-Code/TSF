@@ -1,0 +1,147 @@
+  [tune] 1/204 1s P0-ETTh1-DLinear__s0__Frozen__Clean__none__eNA__val
+  [tune] 26/204 10s P0-ETTh1-DLinear__s0__Naive__Clean__none__eNA__val
+  [tune] 51/204 19s P0-ETTh1-DLinear__s0__COSA-Full2x__Clean__none__eNA__val
+  [tune] 76/204 29s P0-Weather-DLinear__s0__Huber-indepLR__Clean__none__eNA__val
+  [tune] 101/204 55s P1-ETTh1-iTransformer__s0__Naive__Clean__none__eNA__val
+  [tune] 126/204 65s P1-ETTh1-iTransformer__s0__Huber-indepLR__Clean__none__eNA__val
+  [tune] 151/204 74s P1-ETTh1-iTransformer__s0__COSA-Full__Clean__none__eNA__val
+  [tune] 176/204 86s P2-Weather-iTransformer__s0__Huber-indepLR__Clean__none__eNA__val
+  [tune] 201/204 206s P2-Weather-iTransformer__s0__TAFAS-Full__Clean__none__eNA__val
+  [tune] 204/204 207s P2-Weather-iTransformer__s0__TAFAS-Full__Clean__none__eNA__val
+  [tune-ext] 1/30 8s P1-ETTh1-iTransformer__s0__Naive__Clean__none__eNA__val
+  [tune-ext] 26/30 18s P0-Weather-DLinear__s0__Naive__Clean__none__eNA__val
+  [tune-ext] 30/30 26s P0-Weather-DLinear__s0__Naive-indep__Clean__none__eNA__val
+{
+ "P0-ETTh1-DLinear": {
+  "Frozen": {},
+  "Frozen-filter": {},
+  "Naive": {
+   "lr": 3.3333333333333337e-06
+  },
+  "Huber-indepLR": {
+   "lr": 1e-05,
+   "delta": 0.1
+  },
+  "Naive-indep": {
+   "lr": 1.1111111111111112e-06
+  },
+  "TAFAS-Full": {
+   "lr": 0.001
+  },
+  "COSA-Full": {
+   "lr": 0.001
+  },
+  "COSA-Partial": {
+   "lr": 1.1111111111111112e-05
+  },
+  "COSA-Full2x": {
+   "lr": 1.1111111111111112e-05
+  },
+  "TAFAS-Partial": {
+   "lr": 0.001
+  },
+  "TAFAS-Full2x": {
+   "lr": 0.001
+  },
+  "Huber-sameLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 0.1
+  },
+  "Naive-filter": {
+   "lr": 3.3333333333333337e-06
+  }
+ },
+ "P0-Weather-DLinear": {
+  "Frozen": {},
+  "Frozen-filter": {},
+  "Naive": {
+   "lr": 3.3333333333333337e-06
+  },
+  "Huber-indepLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 1.0
+  },
+  "COSA-Full": {
+   "lr": 0.003
+  },
+  "Naive-indep": {
+   "lr": 1e-05
+  },
+  "COSA-Full2x": {
+   "lr": 0.001
+  },
+  "COSA-Partial": {
+   "lr": 0.001
+  },
+  "TAFAS-Full": {
+   "lr": 0.003
+  },
+  "TAFAS-Partial": {
+   "lr": 0.001
+  },
+  "TAFAS-Full2x": {
+   "lr": 0.001
+  },
+  "Huber-sameLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 1.0
+  },
+  "Naive-filter": {
+   "lr": 3.3333333333333337e-06
+  }
+ },
+ "P1-ETTh1-iTransformer": {
+  "Frozen": {},
+  "Frozen-filter": {},
+  "Naive": {
+   "lr": 3.3333333333333337e-06
+  },
+  "Huber-indepLR": {
+   "lr": 1e-05,
+   "delta": 0.1
+  },
+  "Naive-indep": {
+   "lr": 1.1111111111111112e-06
+  },
+  "COSA-Full": {
+   "lr": 0.0001
+  },
+  "TAFAS-Full": {
+   "lr": 0.003
+  },
+  "Huber-sameLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 0.1
+  },
+  "Naive-filter": {
+   "lr": 3.3333333333333337e-06
+  }
+ },
+ "P2-Weather-iTransformer": {
+  "Frozen": {},
+  "Frozen-filter": {},
+  "Naive": {
+   "lr": 3.3333333333333337e-06
+  },
+  "Huber-indepLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 1.0
+  },
+  "COSA-Full": {
+   "lr": 0.003
+  },
+  "Naive-indep": {
+   "lr": 1e-05
+  },
+  "TAFAS-Full": {
+   "lr": 0.003
+  },
+  "Huber-sameLR": {
+   "lr": 3.3333333333333337e-06,
+   "delta": 1.0
+  },
+  "Naive-filter": {
+   "lr": 3.3333333333333337e-06
+  }
+ }
+}

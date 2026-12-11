@@ -1,0 +1,41 @@
+{
+  "L": 96,
+  "H": 96,
+  "configs": {
+    "P0-ETTh1-DLinear":        {"dataset": "ETTh1",   "backbone": "DLinear",      "priority": "P0", "task_C": true},
+    "P0-Weather-DLinear":      {"dataset": "Weather", "backbone": "DLinear",      "priority": "P0", "task_C": true},
+    "P1-ETTh1-iTransformer":   {"dataset": "ETTh1",   "backbone": "iTransformer", "priority": "P1", "task_C": true},
+    "P2-Weather-iTransformer": {"dataset": "Weather", "backbone": "iTransformer", "priority": "P2", "task_C": false}
+  },
+  "model_seeds": [0, 1, 2],
+  "backbone_train": {
+    "DLinear": {"note": "Round-01 recipe (DLinear individual=True + detached per-window normalisation)",
+                "optimizer": "adam", "lr": 0.001, "batch_size": 64, "max_epochs": 30, "patience": 5, "loss": "mse"},
+    "iTransformer": {"note": "official run.py defaults + official scripts (ETTh1: e_layers 2, d_model 256, d_ff 256; Weather: e_layers 3, d_model 512, d_ff 512); seed replaced by model seed 0/1/2",
+                     "optimizer": "adam", "lr": 0.0001, "batch_size": 32, "max_epochs": 10, "patience": 3, "lradj": "type1", "loss": "mse",
+                     "n_heads": 8, "dropout": 0.1, "factor": 1, "activation": "gelu", "embed": "timeF", "freq": "h", "use_norm": true}
+  },
+  "methods_clean": ["Frozen", "Naive", "Huber-sameLR", "Huber-indepLR", "Naive-indep", "TAFAS-Full", "COSA-Full"],
+  "methods_partial_P0": ["TAFAS-Partial", "TAFAS-Full2x", "COSA-Partial", "COSA-Full2x"],
+  "filter_control": ["Frozen-filter", "Naive-filter"],
+  "hp_grid": {
+    "Naive": {"lr": [1e-5, 3e-5, 1e-4, 3e-4, 1e-3]},
+    "Naive-indep": {"lr": [1e-5, 3e-5, 1e-4, 3e-4, 1e-3]},
+    "Huber-sameLR": {"lr": "Naive's selected lr", "delta": [0.1, 0.25, 0.5, 1.0]},
+    "Huber-indepLR": {"lr": [1e-5, 3e-5, 1e-4, 3e-4, 1e-3], "delta": [0.1, 0.25, 0.5, 1.0]},
+    "TAFAS-Full": {"lr": [1e-4, 3e-4, 1e-3, 3e-3, 1e-2]},
+    "TAFAS-Partial": {"lr": [1e-4, 3e-4, 1e-3, 3e-3, 1e-2]},
+    "TAFAS-Full2x": {"lr": [1e-4, 3e-4, 1e-3, 3e-3, 1e-2]},
+    "COSA-Full": {"lr": [1e-4, 3e-4, 1e-3, 3e-3, 1e-2]},
+    "COSA-Partial": {"lr": [1e-4, 3e-4, 1e-3, 3e-3, 1e-2]},
+    "COSA-Full2x": {"lr": [1e-4, 3e-4, 1e-3, 3e-3, 1e-2]},
+    "Naive-filter": {"lr": "Naive's selected lr (fixed Naive, no re-selection)"}
+  },
+  "hp_boundary_extension": "if the best value lies on a grid edge, the grid is extended ONCE on the validation split by two further points in that direction (x3 steps), then locked",
+  "hp_selection": "online Clean run on the validation split, model seed 0, min mean MSE; locked before any test run",
+  "main_fault": {"operator": "bias", "magnitude": 0.5, "duration_mult_H": 4, "n_events": 6,
+                 "drain_margin_mult_H": {"ETTh1": 3, "Weather": 12},
+                 "event_base_seed": {"ETTh1": 23000, "Weather": 24000}},
+  "sensitivity_fault": {"dataset": "Weather", "tag": "bias0.75", "operator": "bias", "magnitude": 0.75, "duration_mult_H": 4},
+  "scenarios": ["Clean", "Input-only", "Feedback-only", "Both"]
+}
