@@ -1,0 +1,135 @@
+           stream       method                             hp   val_mse   val_mae
+0   SynVAR-stable       Frozen                             {}  0.821075  0.719851
+1   SynVAR-stable        Naive                  {"lr": 1e-05}  0.813735  0.716742
+2   SynVAR-stable        Naive                  {"lr": 3e-05}  0.804024  0.712677
+3   SynVAR-stable        Naive                 {"lr": 0.0001}  0.791782  0.707624
+4   SynVAR-stable        Naive                 {"lr": 0.0003}  0.787482  0.705893
+5   SynVAR-stable        Naive                  {"lr": 0.001}  0.793697  0.708818
+6   SynVAR-stable  Naive-indep                  {"lr": 1e-05}  0.817571  0.718377
+7   SynVAR-stable  Naive-indep                  {"lr": 3e-05}  0.811975  0.716036
+8   SynVAR-stable  Naive-indep                 {"lr": 0.0001}  0.801228  0.711568
+9   SynVAR-stable  Naive-indep                 {"lr": 0.0003}  0.794537  0.708780
+10  SynVAR-stable  Naive-indep                  {"lr": 0.001}  0.805093  0.713377
+11  SynVAR-stable   TAFAS-Full                 {"lr": 0.0001}  0.820977  0.719808
+12  SynVAR-stable   TAFAS-Full                 {"lr": 0.0003}  0.820612  0.719651
+13  SynVAR-stable   TAFAS-Full                  {"lr": 0.001}  0.817787  0.718456
+14  SynVAR-stable   TAFAS-Full                  {"lr": 0.003}  0.806894  0.713852
+15  SynVAR-stable   TAFAS-Full                   {"lr": 0.01}  0.798473  0.710224
+16  SynVAR-stable    COSA-Full                 {"lr": 0.0001}  0.820990  0.719815
+17  SynVAR-stable    COSA-Full                 {"lr": 0.0003}  0.820381  0.719559
+18  SynVAR-stable    COSA-Full                  {"lr": 0.001}  0.814390  0.717080
+19  SynVAR-stable    COSA-Full                  {"lr": 0.003}  0.801250  0.711596
+20  SynVAR-stable    COSA-Full                   {"lr": 0.01}  0.797488  0.709869
+21   SynVAR-drift       Frozen                             {}  0.705169  0.664437
+22   SynVAR-drift        Naive                  {"lr": 1e-05}  0.698753  0.661514
+23   SynVAR-drift        Naive                  {"lr": 3e-05}  0.690802  0.657842
+24   SynVAR-drift        Naive                 {"lr": 0.0001}  0.681424  0.653480
+25   SynVAR-drift        Naive                 {"lr": 0.0003}  0.677024  0.651485
+26   SynVAR-drift        Naive                  {"lr": 0.001}  0.680930  0.653564
+27   SynVAR-drift  Naive-indep                  {"lr": 1e-05}  0.701996  0.662967
+28   SynVAR-drift  Naive-indep                  {"lr": 3e-05}  0.697007  0.660634
+29   SynVAR-drift  Naive-indep                 {"lr": 0.0001}  0.687597  0.656158
+30   SynVAR-drift  Naive-indep                 {"lr": 0.0003}  0.681118  0.652865
+31   SynVAR-drift  Naive-indep                  {"lr": 0.001}  0.687921  0.655719
+32   SynVAR-drift   TAFAS-Full                 {"lr": 0.0001}  0.705066  0.664387
+33   SynVAR-drift   TAFAS-Full                 {"lr": 0.0003}  0.704682  0.664204
+34   SynVAR-drift   TAFAS-Full                  {"lr": 0.001}  0.701718  0.662793
+35   SynVAR-drift   TAFAS-Full                  {"lr": 0.003}  0.691198  0.657745
+36   SynVAR-drift   TAFAS-Full                   {"lr": 0.01}  0.682772  0.653564
+37   SynVAR-drift    COSA-Full                 {"lr": 0.0001}  0.705100  0.664406
+38   SynVAR-drift    COSA-Full                 {"lr": 0.0003}  0.704415  0.664090
+39   SynVAR-drift    COSA-Full                  {"lr": 0.001}  0.698734  0.661428
+40   SynVAR-drift    COSA-Full                  {"lr": 0.003}  0.686944  0.655873
+41   SynVAR-drift    COSA-Full                   {"lr": 0.01}  0.681353  0.653259
+42          ETTh1       Frozen                             {}  0.387246  0.405638
+43          ETTh1        Naive                  {"lr": 1e-05}  0.385930  0.404582
+44          ETTh1        Naive                  {"lr": 3e-05}  0.385512  0.404887
+45          ETTh1        Naive                 {"lr": 0.0001}  0.384976  0.406876
+46          ETTh1        Naive                 {"lr": 0.0003}  0.388317  0.408898
+47          ETTh1        Naive                  {"lr": 0.001}  0.422394  0.426964
+48          ETTh1  Naive-indep                  {"lr": 1e-05}  0.388201  0.405328
+49          ETTh1  Naive-indep                  {"lr": 3e-05}  0.388314  0.405404
+50          ETTh1  Naive-indep                 {"lr": 0.0001}  0.385623  0.406846
+51          ETTh1  Naive-indep                 {"lr": 0.0003}  0.398625  0.414362
+52          ETTh1  Naive-indep                  {"lr": 0.001}  0.476547  0.446749
+53          ETTh1   TAFAS-Full                 {"lr": 0.0001}  0.387129  0.405535
+54          ETTh1   TAFAS-Full                 {"lr": 0.0003}  0.386786  0.405242
+55          ETTh1   TAFAS-Full                  {"lr": 0.001}  0.385258  0.404072
+56          ETTh1   TAFAS-Full                  {"lr": 0.003}  0.385696  0.404677
+57          ETTh1   TAFAS-Full                   {"lr": 0.01}  0.405449  0.416623
+58          ETTh1    COSA-Full                 {"lr": 0.0001}  0.387248  0.405612
+59          ETTh1    COSA-Full                 {"lr": 0.0003}  0.387256  0.405501
+60          ETTh1    COSA-Full                  {"lr": 0.001}  0.388161  0.404984
+61          ETTh1    COSA-Full                  {"lr": 0.003}  0.399220  0.407349
+62          ETTh1    COSA-Full                   {"lr": 0.01}  0.416223  0.413485
+63  SynVAR-stable        Huber   {"lr": 0.0003, "delta": 0.1}  0.787672  0.706097
+64  SynVAR-stable        Huber  {"lr": 0.0003, "delta": 0.25}  0.787624  0.706072
+65  SynVAR-stable        Huber   {"lr": 0.0003, "delta": 0.5}  0.787621  0.706052
+66  SynVAR-stable        Huber   {"lr": 0.0003, "delta": 1.0}  0.787515  0.705958
+67   SynVAR-drift        Huber   {"lr": 0.0003, "delta": 0.1}  0.677356  0.651658
+68   SynVAR-drift        Huber  {"lr": 0.0003, "delta": 0.25}  0.677248  0.651593
+69   SynVAR-drift        Huber   {"lr": 0.0003, "delta": 0.5}  0.677119  0.651514
+70   SynVAR-drift        Huber   {"lr": 0.0003, "delta": 1.0}  0.676972  0.651445
+71          ETTh1        Huber   {"lr": 0.0001, "delta": 0.1}  0.383442  0.404590
+72          ETTh1        Huber  {"lr": 0.0001, "delta": 0.25}  0.383224  0.404564
+73          ETTh1        Huber   {"lr": 0.0001, "delta": 0.5}  0.383206  0.404700
+74          ETTh1        Huber   {"lr": 0.0001, "delta": 1.0}  0.383476  0.405294
+{
+ "SynVAR-stable": {
+  "Frozen": {},
+  "Naive": {
+   "lr": 0.0003
+  },
+  "Naive-indep": {
+   "lr": 0.0003
+  },
+  "TAFAS-Full": {
+   "lr": 0.01
+  },
+  "COSA-Full": {
+   "lr": 0.01
+  },
+  "Huber": {
+   "lr": 0.0003,
+   "delta": 1.0
+  }
+ },
+ "SynVAR-drift": {
+  "Frozen": {},
+  "Naive": {
+   "lr": 0.0003
+  },
+  "Naive-indep": {
+   "lr": 0.0003
+  },
+  "TAFAS-Full": {
+   "lr": 0.01
+  },
+  "COSA-Full": {
+   "lr": 0.01
+  },
+  "Huber": {
+   "lr": 0.0003,
+   "delta": 1.0
+  }
+ },
+ "ETTh1": {
+  "Frozen": {},
+  "Naive": {
+   "lr": 0.0001
+  },
+  "Naive-indep": {
+   "lr": 0.0001
+  },
+  "TAFAS-Full": {
+   "lr": 0.001
+  },
+  "COSA-Full": {
+   "lr": 0.0001
+  },
+  "Huber": {
+   "lr": 0.0001,
+   "delta": 0.5
+  }
+ }
+}

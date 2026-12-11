@@ -1,0 +1,13 @@
+PASS t1_window_index_and_maturity
+PASS t2_future_change_does_not_affect_past_predictions
+PASS t2b_guard_rejects_future_read
+PASS t3_predictions_never_rewritten
+PASS t4_backbone_frozen
+PASS t5_reference_and_mask_isolation
+PASS t6_overlapping_window_consistency
+PASS t7_zero_contamination_four_scenarios_identical
+PASS t8_drain_boundaries
+PASS t9_frozen_scenario_invariances
+PASS t10_adapters_start_as_identity
+
+11/11 tests passed

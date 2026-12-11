@@ -1,0 +1,25 @@
+{
+  "L": 96,
+  "H": 24,
+  "streams": ["SynVAR-stable", "SynVAR-drift", "ETTh1"],
+  "model_seeds": [0, 1, 2],
+  "backbone_train": {"optimizer": "adam", "lr": 0.001, "batch_size": 64, "max_epochs": 30, "patience": 5, "loss": "mse"},
+  "main_fault": {"operator": "bias", "magnitude": 0.5, "duration_mult_H": 4, "n_events": 3, "event_base_seed": {"SynVAR-stable": 1000, "SynVAR-drift": 2000, "ETTh1": 3000}},
+  "sensitivity_faults_ETTh1": [
+    {"tag": "bias0.25", "operator": "bias", "magnitude": 0.25, "duration_mult_H": 4},
+    {"tag": "bias0.75", "operator": "bias", "magnitude": 0.75, "duration_mult_H": 4},
+    {"tag": "bias0.5_D=H", "operator": "bias", "magnitude": 0.5, "duration_mult_H": 1},
+    {"tag": "lineardrift0.5", "operator": "linear_drift", "magnitude": 0.5, "duration_mult_H": 4},
+    {"tag": "stuck", "operator": "stuck", "magnitude": 0.0, "duration_mult_H": 4}
+  ],
+  "methods": ["Frozen", "Naive", "Huber", "TAFAS-Full", "COSA-Full", "Naive-indep"],
+  "hp_grid": {
+    "Naive": {"lr": [1e-5, 3e-5, 1e-4, 3e-4, 1e-3]},
+    "Naive-indep": {"lr": [1e-5, 3e-5, 1e-4, 3e-4, 1e-3]},
+    "Huber": {"delta": [0.1, 0.25, 0.5, 1.0], "lr": "same as Naive"},
+    "TAFAS-Full": {"lr": [1e-4, 3e-4, 1e-3, 3e-3, 1e-2]},
+    "COSA-Full": {"lr": [1e-4, 3e-4, 1e-3, 3e-3, 1e-2]}
+  },
+  "hp_selection": "online Clean run on the validation split (origins 8639..11495), model seed 0, min MSE; locked before any test run",
+  "scenarios": ["Clean", "Input-only", "Feedback-only", "Both"]
+}

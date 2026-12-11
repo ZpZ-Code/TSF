@@ -1,0 +1,1 @@
+test_mse: 0.4595, test_mae: 0.4569, train_mse: 0.3734, train_mae: 0.4170

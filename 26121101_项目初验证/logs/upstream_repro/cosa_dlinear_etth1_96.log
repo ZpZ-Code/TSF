@@ -1,0 +1,80 @@
+Epoch: [0][80/80]	Time  0.007 ( 0.017)	Data  0.000 ( 0.004)	MAE 0.466 (0.509)	Loss MSE 4.1597e-01 (5.1874e-01)
+Epoch: [1][80/80]	Time  0.005 ( 0.014)	Data  0.000 ( 0.005)	MAE 0.432 (0.464)	Loss MSE 3.7462e-01 (4.3727e-01)
+Epoch: [2][80/80]	Time  0.007 ( 0.011)	Data  0.000 ( 0.004)	MAE 0.440 (0.445)	Loss MSE 3.9471e-01 (4.0846e-01)
+Epoch: [3][80/80]	Time  0.006 ( 0.014)	Data  0.000 ( 0.005)	MAE 0.434 (0.437)	Loss MSE 4.0727e-01 (3.9647e-01)
+Epoch: [4][80/80]	Time  0.005 ( 0.012)	Data  0.000 ( 0.004)	MAE 0.423 (0.432)	Loss MSE 3.7726e-01 (3.9053e-01)
+Validation epoch[4][14/14]	Time  0.004 ( 0.034)	Data  0.002 ( 0.027)	MAE 0.319 (0.417)	Loss MSE 1.9271e-01 (3.8879e-01)
+Epoch: [5][80/80]	Time  0.005 ( 0.011)	Data  0.000 ( 0.004)	MAE 0.404 (0.429)	Loss MSE 3.3003e-01 (3.8636e-01)
+Epoch: [6][80/80]	Time  0.009 ( 0.014)	Data  0.000 ( 0.005)	MAE 0.440 (0.427)	Loss MSE 4.4030e-01 (3.8369e-01)
+Epoch: [7][80/80]	Time  0.005 ( 0.012)	Data  0.000 ( 0.004)	MAE 0.431 (0.425)	Loss MSE 4.0650e-01 (3.8204e-01)
+Epoch: [8][80/80]	Time  0.007 ( 0.012)	Data  0.000 ( 0.003)	MAE 0.426 (0.423)	Loss MSE 3.8963e-01 (3.8042e-01)
+Epoch: [9][80/80]	Time  0.003 ( 0.013)	Data  0.000 ( 0.005)	MAE 0.403 (0.423)	Loss MSE 3.3767e-01 (3.7947e-01)
+Validation epoch[9][14/14]	Time  0.018 ( 0.028)	Data  0.000 ( 0.022)	MAE 0.314 (0.407)	Loss MSE 1.8652e-01 (3.7800e-01)
+Epoch: [10][80/80]	Time  0.005 ( 0.010)	Data  0.000 ( 0.004)	MAE 0.388 (0.421)	Loss MSE 3.1435e-01 (3.7800e-01)
+Epoch: [11][80/80]	Time  0.003 ( 0.014)	Data  0.000 ( 0.006)	MAE 0.421 (0.421)	Loss MSE 3.7387e-01 (3.7749e-01)
+Epoch: [12][80/80]	Time  0.003 ( 0.015)	Data  0.000 ( 0.008)	MAE 0.438 (0.420)	Loss MSE 4.1329e-01 (3.7645e-01)
+Epoch: [13][80/80]	Time  0.005 ( 0.011)	Data  0.000 ( 0.004)	MAE 0.418 (0.420)	Loss MSE 3.8886e-01 (3.7625e-01)
+Epoch: [14][80/80]	Time  0.005 ( 0.012)	Data  0.000 ( 0.004)	MAE 0.428 (0.419)	Loss MSE 3.9904e-01 (3.7587e-01)
+Validation epoch[14][14/14]	Time  0.003 ( 0.024)	Data  0.000 ( 0.015)	MAE 0.312 (0.403)	Loss MSE 1.8426e-01 (3.7434e-01)
+Epoch: [15][80/80]	Time  0.005 ( 0.013)	Data  0.000 ( 0.005)	MAE 0.414 (0.419)	Loss MSE 3.5190e-01 (3.7548e-01)
+Epoch: [16][80/80]	Time  0.005 ( 0.012)	Data  0.000 ( 0.004)	MAE 0.422 (0.418)	Loss MSE 3.6938e-01 (3.7495e-01)
+Epoch: [17][80/80]	Time  0.005 ( 0.011)	Data  0.000 ( 0.003)	MAE 0.423 (0.418)	Loss MSE 3.8819e-01 (3.7474e-01)
+Epoch: [18][80/80]	Time  0.005 ( 0.013)	Data  0.000 ( 0.007)	MAE 0.404 (0.418)	Loss MSE 3.4551e-01 (3.7452e-01)
+Epoch: [19][80/80]	Time  0.005 ( 0.014)	Data  0.003 ( 0.005)	MAE 0.416 (0.418)	Loss MSE 3.6467e-01 (3.7393e-01)
+Validation epoch[19][14/14]	Time  0.021 ( 0.035)	Data  0.000 ( 0.028)	MAE 0.311 (0.401)	Loss MSE 1.8332e-01 (3.7267e-01)
+Epoch: [20][80/80]	Time  0.003 ( 0.012)	Data  0.000 ( 0.005)	MAE 0.426 (0.417)	Loss MSE 3.9014e-01 (3.7383e-01)
+Epoch: [21][80/80]	Time  0.007 ( 0.013)	Data  0.000 ( 0.004)	MAE 0.420 (0.417)	Loss MSE 3.7789e-01 (3.7377e-01)
+Epoch: [22][80/80]	Time  0.005 ( 0.011)	Data  0.000 ( 0.003)	MAE 0.434 (0.417)	Loss MSE 3.9079e-01 (3.7380e-01)
+Epoch: [23][80/80]	Time  0.004 ( 0.013)	Data  0.000 ( 0.005)	MAE 0.401 (0.417)	Loss MSE 3.2373e-01 (3.7341e-01)
+Epoch: [24][80/80]	Time  0.007 ( 0.015)	Data  0.000 ( 0.006)	MAE 0.405 (0.417)	Loss MSE 3.7468e-01 (3.7321e-01)
+Validation epoch[24][14/14]	Time  0.015 ( 0.026)	Data  0.000 ( 0.019)	MAE 0.311 (0.400)	Loss MSE 1.8298e-01 (3.7209e-01)
+Epoch: [25][80/80]	Time  0.006 ( 0.011)	Data  0.000 ( 0.004)	MAE 0.446 (0.417)	Loss MSE 4.2914e-01 (3.7370e-01)
+Epoch: [26][80/80]	Time  0.004 ( 0.013)	Data  0.000 ( 0.005)	MAE 0.410 (0.417)	Loss MSE 3.5903e-01 (3.7294e-01)
+Epoch: [27][80/80]	Time  0.009 ( 0.012)	Data  0.000 ( 0.004)	MAE 0.408 (0.417)	Loss MSE 3.5000e-01 (3.7302e-01)
+Epoch: [28][80/80]	Time  0.005 ( 0.014)	Data  0.000 ( 0.006)	MAE 0.435 (0.417)	Loss MSE 4.0213e-01 (3.7358e-01)
+Epoch: [29][80/80]	Time  0.015 ( 0.012)	Data  0.000 ( 0.004)	MAE 0.423 (0.417)	Loss MSE 3.7987e-01 (3.7360e-01)
+Validation epoch[29][14/14]	Time  0.024 ( 0.027)	Data  0.000 ( 0.019)	MAE 0.311 (0.400)	Loss MSE 1.8291e-01 (3.7200e-01)
+{
+  "model": "SimpleAdapter",
+  "time_statistics": {
+    "adapter_operations": {
+      "context_generation_ms": 1.44,
+      "adapter_forward_pass_ms": 1.05,
+      "final_prediction_ms": 1.226,
+      "total_adapter_operation_ms": 3.716
+    },
+    "adaptation_training": {
+      "loss_computation_ms": 1.039,
+      "backward_update_ms": 7.616,
+      "per_adaptation_step_ms": 11.133,
+      "total_per_batch_ms": 33.404,
+      "adaptation_steps": 3,
+      "pogt": true,
+      "full_gt_adaptation_ms": 31.923,
+      "full_gt_adaptation_count": 129,
+      "partial_gt_adaptation_ms": 34.83,
+      "partial_gt_adaptation_count": 134,
+      "pending_at_teardown": 5
+    },
+    "other_operations": {
+      "base_model_prediction_ms": 1.156,
+      "buffer_update_ms": 1.054,
+      "metric_computation_ms": 3.301,
+      "paas_period_calculation_ms": 4.218
+    },
+    "overall_stats": {
+      "total_time_seconds": 11.55,
+      "total_adaptations": 789,
+      "avg_time_per_adaptation_ms": 33.404,
+      "throughput_samples_per_sec": 293.4
+    }
+  },
+  "final_results": {
+    "adaptation_count": 789,
+    "test_mse": 0.45482710003852844
+  },
+  "parameters": {
+    "total_params": 71911
+  }
+}
+

@@ -1,0 +1,5 @@
+method,commit,backbone,dataset,split,L,H,frozen_test_mse,tta_test_mse,rel_gain_pct,paper_frozen_mse,paper_tta_mse,paper_rel_gain_pct,source_of_paper_numbers,log
+TAFAS,139bf98,DLinear (shared ch.),ETTh1,0.7/0.1/0.2,96,96,0.4695,0.4618,1.64,0.451,0.442,2.00,arXiv 2501.04970 Table 1,logs/upstream_repro/tafas_dlinear_etth1_96.log
+TAFAS,139bf98,DLinear (shared ch.),ETTh1,0.7/0.1/0.2,96,720,0.7117,0.6820,4.17,0.700,0.669,4.43,arXiv 2501.04970 Table 1,logs/upstream_repro/tafas_dlinear_etth1_720.log
+COSA,527c0fe,DLinear (shared ch.),ETTh1,0.7/0.1/0.2,96,96,0.4595,0.4548,1.02,NA,NA,NA,paper PDF not retrievable (OpenReview challenge),logs/upstream_repro/cosa_dlinear_etth1_96.log + cosa_frozen_96_test.txt
+COSA,527c0fe,DLinear (shared ch.),ETTh1,0.7/0.1/0.2,96,720,0.7051,0.6772,3.96,NA,NA,NA,paper PDF not retrievable (OpenReview challenge),logs/upstream_repro/cosa_dlinear_etth1_720.log + cosa_frozen_720_test.txt

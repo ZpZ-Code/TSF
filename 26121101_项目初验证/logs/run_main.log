@@ -1,0 +1,13 @@
+main: 540 jobs on 20 workers
+  1/540  5s  SynVAR-stable__s0__Frozen__Feedback-only__main_bias0.5_D4H__e2
+  51/540  31s  SynVAR-stable__s1__Frozen__Input-only__main_bias0.5_D4H__e0
+  101/540  53s  SynVAR-stable__s1__COSA-Full__Input-only__main_bias0.5_D4H__e0
+  151/540  76s  SynVAR-stable__s2__TAFAS-Full__Input-only__main_bias0.5_D4H__e0
+  201/540  101s  SynVAR-drift__s0__Huber__Input-only__main_bias0.5_D4H__e1
+  251/540  127s  SynVAR-drift__s1__Naive__Input-only__main_bias0.5_D4H__e0
+  301/540  148s  SynVAR-drift__s1__Naive-indep__Input-only__main_bias0.5_D4H__e2
+  351/540  176s  ETTh1__s0__Frozen__Input-only__main_bias0.5_D4H__e0
+  401/540  200s  ETTh1__s0__COSA-Full__Input-only__main_bias0.5_D4H__e1
+  451/540  225s  ETTh1__s1__TAFAS-Full__Input-only__main_bias0.5_D4H__e2
+  501/540  248s  ETTh1__s2__Huber__Feedback-only__main_bias0.5_D4H__e0
+done 540 jobs in 267s

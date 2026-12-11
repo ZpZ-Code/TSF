@@ -1,0 +1,46 @@
+Epoch: [0][37/37]	Time  0.009 ( 0.046)	Data  0.024 ( 0.009)	MAE 0.608 (0.639)	Loss MSE 7.2933e-01 (7.9626e-01)
+Epoch: [1][37/37]	Time  0.009 ( 0.028)	Data  0.004 ( 0.010)	MAE 0.598 (0.614)	Loss MSE 7.2008e-01 (7.4594e-01)
+Epoch: [2][37/37]	Time  0.008 ( 0.028)	Data  0.000 ( 0.012)	MAE 0.602 (0.598)	Loss MSE 7.2892e-01 (7.1555e-01)
+Epoch: [3][37/37]	Time  0.016 ( 0.023)	Data  0.011 ( 0.011)	MAE 0.587 (0.588)	Loss MSE 6.9507e-01 (6.9672e-01)
+Epoch: [4][37/37]	Time  0.007 ( 0.024)	Data  0.000 ( 0.010)	MAE 0.586 (0.583)	Loss MSE 6.9689e-01 (6.8624e-01)
+Validation epoch[4][11/11]	Time  0.013 ( 0.028)	Data  0.004 ( 0.018)	MAE 0.467 (0.520)	Loss MSE 4.5155e-01 (5.8173e-01)
+Epoch: [5][37/37]	Time  0.009 ( 0.026)	Data  0.000 ( 0.013)	MAE 0.579 (0.579)	Loss MSE 6.7890e-01 (6.8022e-01)
+Epoch: [6][37/37]	Time  0.017 ( 0.022)	Data  0.008 ( 0.012)	MAE 0.565 (0.576)	Loss MSE 6.5442e-01 (6.7556e-01)
+Epoch: [7][37/37]	Time  0.019 ( 0.025)	Data  0.011 ( 0.010)	MAE 0.560 (0.575)	Loss MSE 6.3493e-01 (6.7252e-01)
+Epoch: [8][37/37]	Time  0.016 ( 0.024)	Data  0.011 ( 0.011)	MAE 0.587 (0.573)	Loss MSE 7.0044e-01 (6.7072e-01)
+Epoch: [9][37/37]	Time  0.019 ( 0.024)	Data  0.003 ( 0.010)	MAE 0.580 (0.572)	Loss MSE 6.8318e-01 (6.6878e-01)
+Validation epoch[9][11/11]	Time  0.028 ( 0.031)	Data  0.000 ( 0.019)	MAE 0.462 (0.507)	Loss MSE 4.4969e-01 (5.6204e-01)
+Epoch: [10][37/37]	Time  0.008 ( 0.022)	Data  0.010 ( 0.012)	MAE 0.569 (0.571)	Loss MSE 6.7640e-01 (6.6824e-01)
+Epoch: [11][37/37]	Time  0.011 ( 0.023)	Data  0.008 ( 0.011)	MAE 0.567 (0.570)	Loss MSE 6.6357e-01 (6.6661e-01)
+Epoch: [12][37/37]	Time  0.011 ( 0.020)	Data  0.022 ( 0.010)	MAE 0.584 (0.570)	Loss MSE 6.9431e-01 (6.6611e-01)
+Epoch: [13][37/37]	Time  0.021 ( 0.023)	Data  0.000 ( 0.012)	MAE 0.551 (0.569)	Loss MSE 6.3203e-01 (6.6510e-01)
+Epoch: [14][37/37]	Time  0.111 ( 0.032)	Data  0.000 ( 0.013)	MAE 0.572 (0.569)	Loss MSE 6.8205e-01 (6.6556e-01)
+Validation epoch[14][11/11]	Time  0.128 ( 0.141)	Data  0.000 ( 0.015)	MAE 0.460 (0.503)	Loss MSE 4.4884e-01 (5.5701e-01)
+Epoch: [15][37/37]	Time  0.142 ( 0.111)	Data  0.000 ( 0.006)	MAE 0.559 (0.569)	Loss MSE 6.3481e-01 (6.6521e-01)
+Epoch: [16][37/37]	Time  0.119 ( 0.125)	Data  0.000 ( 0.006)	MAE 0.557 (0.569)	Loss MSE 6.4678e-01 (6.6529e-01)
+Epoch: [17][37/37]	Time  0.087 ( 0.114)	Data  0.000 ( 0.004)	MAE 0.577 (0.568)	Loss MSE 6.9171e-01 (6.6436e-01)
+Epoch: [18][37/37]	Time  0.100 ( 0.100)	Data  0.000 ( 0.007)	MAE 0.570 (0.568)	Loss MSE 6.7126e-01 (6.6400e-01)
+Epoch: [19][37/37]	Time  0.103 ( 0.123)	Data  0.000 ( 0.006)	MAE 0.557 (0.568)	Loss MSE 6.3412e-01 (6.6325e-01)
+Validation epoch[19][11/11]	Time  0.098 ( 0.114)	Data  0.000 ( 0.018)	MAE 0.459 (0.502)	Loss MSE 4.4882e-01 (5.5538e-01)
+Epoch: [20][37/37]	Time  0.103 ( 0.125)	Data  0.000 ( 0.006)	MAE 0.552 (0.567)	Loss MSE 6.4317e-01 (6.6280e-01)
+Epoch: [21][37/37]	Time  0.174 ( 0.095)	Data  0.000 ( 0.007)	MAE 0.560 (0.567)	Loss MSE 6.4738e-01 (6.6240e-01)
+Epoch: [22][37/37]	Time  0.114 ( 0.106)	Data  0.000 ( 0.009)	MAE 0.558 (0.567)	Loss MSE 6.4635e-01 (6.6295e-01)
+Epoch: [23][37/37]	Time  0.152 ( 0.122)	Data  0.000 ( 0.006)	MAE 0.569 (0.567)	Loss MSE 6.5689e-01 (6.6329e-01)
+Epoch: [24][37/37]	Time  0.106 ( 0.114)	Data  0.000 ( 0.009)	MAE 0.548 (0.568)	Loss MSE 6.1800e-01 (6.6374e-01)
+Validation epoch[24][11/11]	Time  0.132 ( 0.135)	Data  0.000 ( 0.017)	MAE 0.459 (0.501)	Loss MSE 4.4872e-01 (5.5482e-01)
+Epoch: [25][37/37]	Time  0.044 ( 0.117)	Data  0.000 ( 0.005)	MAE 0.574 (0.567)	Loss MSE 6.7104e-01 (6.6248e-01)
+Epoch: [26][37/37]	Time  0.155 ( 0.088)	Data  0.000 ( 0.008)	MAE 0.551 (0.567)	Loss MSE 6.2045e-01 (6.6308e-01)
+Epoch: [27][37/37]	Time  0.119 ( 0.107)	Data  0.000 ( 0.006)	MAE 0.584 (0.567)	Loss MSE 7.0575e-01 (6.6197e-01)
+Epoch: [28][37/37]	Time  0.122 ( 0.121)	Data  0.000 ( 0.005)	MAE 0.570 (0.567)	Loss MSE 6.7269e-01 (6.6286e-01)
+Epoch: [29][37/37]	Time  0.115 ( 0.086)	Data  0.000 ( 0.005)	MAE 0.548 (0.567)	Loss MSE 6.2648e-01 (6.6286e-01)
+Validation epoch[29][11/11]	Time  0.109 ( 0.118)	Data  0.000 ( 0.013)	MAE 0.459 (0.501)	Loss MSE 4.4873e-01 (5.5474e-01)
+Loading checkpoint from ./checkpoints/DLinear/ETTh1_720/checkpoint_best.pth
+Loaded pre-trained model from ./checkpoints/DLinear/ETTh1_720/checkpoint_best.pth
+After TSF-TTA of TAFAS
+Number of adaptations: 188
+Test MSE: 0.6820, Test MAE: 0.6076
+
+
+
+Results without TSF-TTA:
+test_mse: 0.7117, test_mae: 0.6160, train_mse: 0.6629, train_mae: 0.5671

@@ -1,0 +1,10 @@
+lrsweep: 378 jobs on 20 workers
+  1/378  13s  ETTh1__s0__Naive__Input-only__main_bias0.5_D4H__e0__lrlr0.0001
+  51/378  36s  ETTh1__s1__Naive__Both__main_bias0.5_D4H__e0__lrlr0.001
+  101/378  67s  ETTh1__s2__Naive-indep__Input-only__main_bias0.5_D4H__e1__lrlr0.0001
+  151/378  93s  ETTh1__s0__Naive-indep__Clean__main_bias0.5_D4H__eNA__lrlr0.003
+  201/378  124s  ETTh1__s1__Huber__Both__main_bias0.5_D4H__e1__lrlr0.0003_delta0.1
+  251/378  149s  ETTh1__s2__Huber__Input-only__main_bias0.5_D4H__e1__lrlr0.003_delta0.1
+  301/378  169s  ETTh1__s0__TAFAS-Full__Both__main_bias0.5_D4H__e2__lrlr0.01
+  351/378  195s  ETTh1__s2__COSA-Full__Clean__main_bias0.5_D4H__eNA__lrlr0.003
+done 378 jobs in 212s

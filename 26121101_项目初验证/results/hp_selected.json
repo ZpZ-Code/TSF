@@ -1,0 +1,59 @@
+{
+ "SynVAR-stable": {
+  "Frozen": {},
+  "Naive": {
+   "lr": 0.0003
+  },
+  "Naive-indep": {
+   "lr": 0.0003
+  },
+  "TAFAS-Full": {
+   "lr": 0.01
+  },
+  "COSA-Full": {
+   "lr": 0.01
+  },
+  "Huber": {
+   "lr": 0.0003,
+   "delta": 1.0
+  }
+ },
+ "SynVAR-drift": {
+  "Frozen": {},
+  "Naive": {
+   "lr": 0.0003
+  },
+  "Naive-indep": {
+   "lr": 0.0003
+  },
+  "TAFAS-Full": {
+   "lr": 0.01
+  },
+  "COSA-Full": {
+   "lr": 0.01
+  },
+  "Huber": {
+   "lr": 0.0003,
+   "delta": 1.0
+  }
+ },
+ "ETTh1": {
+  "Frozen": {},
+  "Naive": {
+   "lr": 0.0001
+  },
+  "Naive-indep": {
+   "lr": 0.0001
+  },
+  "TAFAS-Full": {
+   "lr": 0.001
+  },
+  "COSA-Full": {
+   "lr": 0.0001
+  },
+  "Huber": {
+   "lr": 0.0001,
+   "delta": 0.5
+  }
+ }
+}

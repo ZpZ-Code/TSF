@@ -1,0 +1,15 @@
+sens: 630 jobs on 20 workers
+  1/630  4s  ETTh1__s0__Frozen__Both__bias0.25__e2
+  51/630  32s  ETTh1__s1__Naive__Input-only__bias0.25__e0
+  101/630  55s  ETTh1__s2__TAFAS-Full__Input-only__bias0.25__e1
+  151/630  77s  ETTh1__s0__Huber__Clean__bias0.75__eNA
+  201/630  104s  ETTh1__s1__COSA-Full__Input-only__bias0.75__e0
+  251/630  128s  ETTh1__s2__COSA-Full__Both__bias0.75__e2
+  301/630  152s  ETTh1__s0__Naive-indep__Both__bias0.5_D=H__e2
+  351/630  177s  ETTh1__s2__TAFAS-Full__Both__bias0.5_D=H__e1
+  401/630  199s  ETTh1__s0__Huber__Input-only__lineardrift0.5__e1
+  451/630  224s  ETTh1__s1__Huber__Both__lineardrift0.5__e2
+  501/630  249s  ETTh1__s2__COSA-Full__Input-only__lineardrift0.5__e2
+  551/630  272s  ETTh1__s0__Naive-indep__Both__stuck__e1
+  601/630  299s  ETTh1__s2__TAFAS-Full__Input-only__stuck__e1
+done 630 jobs in 313s
